@@ -1,0 +1,4 @@
+# Only for sam2_reference.py (SAM2 comparison masks)
+# The classical methods do not need any of this.
+torch>=2.1
+ultralytics>=8.3

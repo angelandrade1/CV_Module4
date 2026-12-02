@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# files written by each run of segment_rgb.py, segment_thermal.py and fourier_edges.py (default --out)
+output/cli/
+
+# SAM2 weights downloaded by sam2_reference.py --download (hundreds of MB; .part while downloading)
+models/

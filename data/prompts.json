@@ -1,0 +1,8734 @@
+{
+ "rgb": [
+  {
+   "id": "FudanPed00001_p1",
+   "image": "rgb/images/FudanPed00001.png",
+   "box": [
+    159,
+    181,
+    301,
+    430
+   ],
+   "gt": "rgb/gt/FudanPed00001_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 250,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00001_p2",
+   "image": "rgb/images/FudanPed00001.png",
+   "box": [
+    419,
+    170,
+    534,
+    485
+   ],
+   "gt": "rgb/gt/FudanPed00001_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 316,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00002_p1",
+   "image": "rgb/images/FudanPed00002.png",
+   "box": [
+    67,
+    92,
+    190,
+    379
+   ],
+   "gt": "rgb/gt/FudanPed00002_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 288,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00003_p1",
+   "image": "rgb/images/FudanPed00003.png",
+   "box": [
+    292,
+    134,
+    446,
+    420
+   ],
+   "gt": "rgb/gt/FudanPed00003_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 287,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00004_p1",
+   "image": "rgb/images/FudanPed00004.png",
+   "box": [
+    167,
+    59,
+    323,
+    337
+   ],
+   "gt": "rgb/gt/FudanPed00004_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 279,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00004_p2",
+   "image": "rgb/images/FudanPed00004.png",
+   "box": [
+    8,
+    60,
+    47,
+    179
+   ],
+   "gt": "rgb/gt/FudanPed00004_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 120,
+   "size": "medium",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00005_p1",
+   "image": "rgb/images/FudanPed00005.png",
+   "box": [
+    187,
+    58,
+    319,
+    335
+   ],
+   "gt": "rgb/gt/FudanPed00005_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 278,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00005_p2",
+   "image": "rgb/images/FudanPed00005.png",
+   "box": [
+    1,
+    52,
+    39,
+    157
+   ],
+   "gt": "rgb/gt/FudanPed00005_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 106,
+   "size": "medium",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00006_p1",
+   "image": "rgb/images/FudanPed00006.png",
+   "box": [
+    207,
+    107,
+    345,
+    384
+   ],
+   "gt": "rgb/gt/FudanPed00006_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 278,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00006_p2",
+   "image": "rgb/images/FudanPed00006.png",
+   "box": [
+    1,
+    107,
+    86,
+    383
+   ],
+   "gt": "rgb/gt/FudanPed00006_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 277,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00007_p1",
+   "image": "rgb/images/FudanPed00007.png",
+   "box": [
+    111,
+    68,
+    217,
+    345
+   ],
+   "gt": "rgb/gt/FudanPed00007_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 278,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00007_p2",
+   "image": "rgb/images/FudanPed00007.png",
+   "box": [
+    377,
+    75,
+    528,
+    376
+   ],
+   "gt": "rgb/gt/FudanPed00007_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 302,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00007_p3",
+   "image": "rgb/images/FudanPed00007.png",
+   "box": [
+    316,
+    107,
+    346,
+    191
+   ],
+   "gt": "rgb/gt/FudanPed00007_mask.png",
+   "gt_label": 3,
+   "split": "dev",
+   "height_px": 85,
+   "size": "medium",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00008_p1",
+   "image": "rgb/images/FudanPed00008.png",
+   "box": [
+    227,
+    157,
+    369,
+    435
+   ],
+   "gt": "rgb/gt/FudanPed00008_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 279,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00008_p2",
+   "image": "rgb/images/FudanPed00008.png",
+   "box": [
+    38,
+    178,
+    114,
+    362
+   ],
+   "gt": "rgb/gt/FudanPed00008_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 185,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00009_p1",
+   "image": "rgb/images/FudanPed00009.png",
+   "box": [
+    305,
+    137,
+    452,
+    429
+   ],
+   "gt": "rgb/gt/FudanPed00009_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 293,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00009_p2",
+   "image": "rgb/images/FudanPed00009.png",
+   "box": [
+    156,
+    123,
+    297,
+    397
+   ],
+   "gt": "rgb/gt/FudanPed00009_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 275,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00010_p1",
+   "image": "rgb/images/FudanPed00010.png",
+   "box": [
+    280,
+    89,
+    400,
+    373
+   ],
+   "gt": "rgb/gt/FudanPed00010_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 285,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00011_p1",
+   "image": "rgb/images/FudanPed00011.png",
+   "box": [
+    277,
+    111,
+    437,
+    393
+   ],
+   "gt": "rgb/gt/FudanPed00011_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 283,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00012_p1",
+   "image": "rgb/images/FudanPed00012.png",
+   "box": [
+    158,
+    70,
+    294,
+    360
+   ],
+   "gt": "rgb/gt/FudanPed00012_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 291,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00012_p2",
+   "image": "rgb/images/FudanPed00012.png",
+   "box": [
+    327,
+    57,
+    438,
+    326
+   ],
+   "gt": "rgb/gt/FudanPed00012_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 270,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00013_p1",
+   "image": "rgb/images/FudanPed00013.png",
+   "box": [
+    388,
+    192,
+    553,
+    475
+   ],
+   "gt": "rgb/gt/FudanPed00013_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 284,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00014_p1",
+   "image": "rgb/images/FudanPed00014.png",
+   "box": [
+    233,
+    85,
+    404,
+    366
+   ],
+   "gt": "rgb/gt/FudanPed00014_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 282,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00015_p1",
+   "image": "rgb/images/FudanPed00015.png",
+   "box": [
+    18,
+    42,
+    173,
+    326
+   ],
+   "gt": "rgb/gt/FudanPed00015_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 285,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00016_p1",
+   "image": "rgb/images/FudanPed00016.png",
+   "box": [
+    79,
+    85,
+    204,
+    382
+   ],
+   "gt": "rgb/gt/FudanPed00016_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 298,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00016_p2",
+   "image": "rgb/images/FudanPed00016.png",
+   "box": [
+    278,
+    93,
+    399,
+    360
+   ],
+   "gt": "rgb/gt/FudanPed00016_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 268,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00016_p3",
+   "image": "rgb/images/FudanPed00016.png",
+   "box": [
+    410,
+    100,
+    494,
+    377
+   ],
+   "gt": "rgb/gt/FudanPed00016_mask.png",
+   "gt_label": 3,
+   "split": "dev",
+   "height_px": 278,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00017_p1",
+   "image": "rgb/images/FudanPed00017.png",
+   "box": [
+    114,
+    47,
+    243,
+    331
+   ],
+   "gt": "rgb/gt/FudanPed00017_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 285,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00018_p1",
+   "image": "rgb/images/FudanPed00018.png",
+   "box": [
+    19,
+    18,
+    125,
+    303
+   ],
+   "gt": "rgb/gt/FudanPed00018_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 286,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00019_p1",
+   "image": "rgb/images/FudanPed00019.png",
+   "box": [
+    6,
+    134,
+    141,
+    388
+   ],
+   "gt": "rgb/gt/FudanPed00019_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 255,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00019_p2",
+   "image": "rgb/images/FudanPed00019.png",
+   "box": [
+    193,
+    122,
+    338,
+    420
+   ],
+   "gt": "rgb/gt/FudanPed00019_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 299,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00020_p1",
+   "image": "rgb/images/FudanPed00020.png",
+   "box": [
+    338,
+    98,
+    507,
+    380
+   ],
+   "gt": "rgb/gt/FudanPed00020_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 283,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00021_p1",
+   "image": "rgb/images/FudanPed00021.png",
+   "box": [
+    323,
+    75,
+    469,
+    366
+   ],
+   "gt": "rgb/gt/FudanPed00021_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 292,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00021_p2",
+   "image": "rgb/images/FudanPed00021.png",
+   "box": [
+    233,
+    92,
+    267,
+    166
+   ],
+   "gt": "rgb/gt/FudanPed00021_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 75,
+   "size": "medium",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00021_p3",
+   "image": "rgb/images/FudanPed00021.png",
+   "box": [
+    46,
+    94,
+    68,
+    159
+   ],
+   "gt": "rgb/gt/FudanPed00021_mask.png",
+   "gt_label": 3,
+   "split": "dev",
+   "height_px": 66,
+   "size": "medium",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00022_p1",
+   "image": "rgb/images/FudanPed00022.png",
+   "box": [
+    111,
+    168,
+    208,
+    448
+   ],
+   "gt": "rgb/gt/FudanPed00022_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 281,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00022_p2",
+   "image": "rgb/images/FudanPed00022.png",
+   "box": [
+    396,
+    170,
+    513,
+    454
+   ],
+   "gt": "rgb/gt/FudanPed00022_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 285,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00023_p1",
+   "image": "rgb/images/FudanPed00023.png",
+   "box": [
+    201,
+    83,
+    340,
+    365
+   ],
+   "gt": "rgb/gt/FudanPed00023_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 283,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00024_p1",
+   "image": "rgb/images/FudanPed00024.png",
+   "box": [
+    102,
+    83,
+    269,
+    369
+   ],
+   "gt": "rgb/gt/FudanPed00024_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 287,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00025_p1",
+   "image": "rgb/images/FudanPed00025.png",
+   "box": [
+    225,
+    68,
+    395,
+    353
+   ],
+   "gt": "rgb/gt/FudanPed00025_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 286,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00025_p2",
+   "image": "rgb/images/FudanPed00025.png",
+   "box": [
+    43,
+    86,
+    93,
+    255
+   ],
+   "gt": "rgb/gt/FudanPed00025_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 170,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00025_p3",
+   "image": "rgb/images/FudanPed00025.png",
+   "box": [
+    127,
+    73,
+    188,
+    261
+   ],
+   "gt": "rgb/gt/FudanPed00025_mask.png",
+   "gt_label": 3,
+   "split": "dev",
+   "height_px": 189,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00025_p4",
+   "image": "rgb/images/FudanPed00025.png",
+   "box": [
+    179,
+    52,
+    227,
+    254
+   ],
+   "gt": "rgb/gt/FudanPed00025_mask.png",
+   "gt_label": 4,
+   "split": "dev",
+   "height_px": 203,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00025_p5",
+   "image": "rgb/images/FudanPed00025.png",
+   "box": [
+    212,
+    72,
+    272,
+    261
+   ],
+   "gt": "rgb/gt/FudanPed00025_mask.png",
+   "gt_label": 5,
+   "split": "dev",
+   "height_px": 190,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00025_p6",
+   "image": "rgb/images/FudanPed00025.png",
+   "box": [
+    313,
+    61,
+    382,
+    265
+   ],
+   "gt": "rgb/gt/FudanPed00025_mask.png",
+   "gt_label": 6,
+   "split": "dev",
+   "height_px": 205,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00026_p1",
+   "image": "rgb/images/FudanPed00026.png",
+   "box": [
+    43,
+    77,
+    149,
+    388
+   ],
+   "gt": "rgb/gt/FudanPed00026_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 312,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00026_p2",
+   "image": "rgb/images/FudanPed00026.png",
+   "box": [
+    184,
+    88,
+    278,
+    372
+   ],
+   "gt": "rgb/gt/FudanPed00026_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 285,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00027_p1",
+   "image": "rgb/images/FudanPed00027.png",
+   "box": [
+    103,
+    44,
+    252,
+    327
+   ],
+   "gt": "rgb/gt/FudanPed00027_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 284,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00028_p1",
+   "image": "rgb/images/FudanPed00028.png",
+   "box": [
+    6,
+    15,
+    148,
+    302
+   ],
+   "gt": "rgb/gt/FudanPed00028_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 288,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00028_p2",
+   "image": "rgb/images/FudanPed00028.png",
+   "box": [
+    185,
+    17,
+    315,
+    320
+   ],
+   "gt": "rgb/gt/FudanPed00028_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 304,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00029_p1",
+   "image": "rgb/images/FudanPed00029.png",
+   "box": [
+    245,
+    71,
+    367,
+    350
+   ],
+   "gt": "rgb/gt/FudanPed00029_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 280,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00030_p1",
+   "image": "rgb/images/FudanPed00030.png",
+   "box": [
+    58,
+    84,
+    207,
+    374
+   ],
+   "gt": "rgb/gt/FudanPed00030_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 291,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00031_p1",
+   "image": "rgb/images/FudanPed00031.png",
+   "box": [
+    297,
+    121,
+    443,
+    407
+   ],
+   "gt": "rgb/gt/FudanPed00031_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 287,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00032_p1",
+   "image": "rgb/images/FudanPed00032.png",
+   "box": [
+    455,
+    161,
+    572,
+    452
+   ],
+   "gt": "rgb/gt/FudanPed00032_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 292,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00033_p1",
+   "image": "rgb/images/FudanPed00033.png",
+   "box": [
+    164,
+    52,
+    303,
+    345
+   ],
+   "gt": "rgb/gt/FudanPed00033_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 294,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00034_p1",
+   "image": "rgb/images/FudanPed00034.png",
+   "box": [
+    110,
+    36,
+    253,
+    329
+   ],
+   "gt": "rgb/gt/FudanPed00034_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 294,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00035_p1",
+   "image": "rgb/images/FudanPed00035.png",
+   "box": [
+    63,
+    38,
+    194,
+    330
+   ],
+   "gt": "rgb/gt/FudanPed00035_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 293,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00036_p1",
+   "image": "rgb/images/FudanPed00036.png",
+   "box": [
+    130,
+    97,
+    278,
+    393
+   ],
+   "gt": "rgb/gt/FudanPed00036_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 297,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00036_p2",
+   "image": "rgb/images/FudanPed00036.png",
+   "box": [
+    801,
+    119,
+    936,
+    380
+   ],
+   "gt": "rgb/gt/FudanPed00036_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 262,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00036_p3",
+   "image": "rgb/images/FudanPed00036.png",
+   "box": [
+    243,
+    132,
+    329,
+    362
+   ],
+   "gt": "rgb/gt/FudanPed00036_mask.png",
+   "gt_label": 3,
+   "split": "dev",
+   "height_px": 231,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00036_p4",
+   "image": "rgb/images/FudanPed00036.png",
+   "box": [
+    725,
+    144,
+    788,
+    344
+   ],
+   "gt": "rgb/gt/FudanPed00036_mask.png",
+   "gt_label": 4,
+   "split": "dev",
+   "height_px": 201,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00037_p1",
+   "image": "rgb/images/FudanPed00037.png",
+   "box": [
+    258,
+    62,
+    414,
+    348
+   ],
+   "gt": "rgb/gt/FudanPed00037_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 287,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00037_p2",
+   "image": "rgb/images/FudanPed00037.png",
+   "box": [
+    189,
+    97,
+    208,
+    169
+   ],
+   "gt": "rgb/gt/FudanPed00037_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 73,
+   "size": "medium",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00038_p1",
+   "image": "rgb/images/FudanPed00038.png",
+   "box": [
+    218,
+    43,
+    399,
+    330
+   ],
+   "gt": "rgb/gt/FudanPed00038_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 288,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00039_p1",
+   "image": "rgb/images/FudanPed00039.png",
+   "box": [
+    136,
+    136,
+    198,
+    310
+   ],
+   "gt": "rgb/gt/FudanPed00039_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 175,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00039_p2",
+   "image": "rgb/images/FudanPed00039.png",
+   "box": [
+    230,
+    129,
+    330,
+    409
+   ],
+   "gt": "rgb/gt/FudanPed00039_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 281,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00040_p1",
+   "image": "rgb/images/FudanPed00040.png",
+   "box": [
+    200,
+    156,
+    278,
+    436
+   ],
+   "gt": "rgb/gt/FudanPed00040_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 281,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00040_p2",
+   "image": "rgb/images/FudanPed00040.png",
+   "box": [
+    278,
+    171,
+    376,
+    429
+   ],
+   "gt": "rgb/gt/FudanPed00040_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 259,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00041_p1",
+   "image": "rgb/images/FudanPed00041.png",
+   "box": [
+    350,
+    160,
+    438,
+    436
+   ],
+   "gt": "rgb/gt/FudanPed00041_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 277,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00041_p2",
+   "image": "rgb/images/FudanPed00041.png",
+   "box": [
+    283,
+    180,
+    356,
+    438
+   ],
+   "gt": "rgb/gt/FudanPed00041_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 259,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00041_p3",
+   "image": "rgb/images/FudanPed00041.png",
+   "box": [
+    41,
+    185,
+    109,
+    387
+   ],
+   "gt": "rgb/gt/FudanPed00041_mask.png",
+   "gt_label": 3,
+   "split": "dev",
+   "height_px": 203,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00042_p1",
+   "image": "rgb/images/FudanPed00042.png",
+   "box": [
+    158,
+    185,
+    249,
+    469
+   ],
+   "gt": "rgb/gt/FudanPed00042_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 285,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00042_p2",
+   "image": "rgb/images/FudanPed00042.png",
+   "box": [
+    287,
+    155,
+    391,
+    448
+   ],
+   "gt": "rgb/gt/FudanPed00042_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 294,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00043_p1",
+   "image": "rgb/images/FudanPed00043.png",
+   "box": [
+    63,
+    138,
+    146,
+    425
+   ],
+   "gt": "rgb/gt/FudanPed00043_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 288,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00043_p2",
+   "image": "rgb/images/FudanPed00043.png",
+   "box": [
+    155,
+    138,
+    247,
+    434
+   ],
+   "gt": "rgb/gt/FudanPed00043_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 297,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00043_p3",
+   "image": "rgb/images/FudanPed00043.png",
+   "box": [
+    260,
+    127,
+    357,
+    430
+   ],
+   "gt": "rgb/gt/FudanPed00043_mask.png",
+   "gt_label": 3,
+   "split": "dev",
+   "height_px": 304,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00044_p1",
+   "image": "rgb/images/FudanPed00044.png",
+   "box": [
+    245,
+    169,
+    339,
+    461
+   ],
+   "gt": "rgb/gt/FudanPed00044_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 293,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00044_p2",
+   "image": "rgb/images/FudanPed00044.png",
+   "box": [
+    336,
+    174,
+    425,
+    463
+   ],
+   "gt": "rgb/gt/FudanPed00044_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 290,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00044_p3",
+   "image": "rgb/images/FudanPed00044.png",
+   "box": [
+    36,
+    128,
+    180,
+    491
+   ],
+   "gt": "rgb/gt/FudanPed00044_mask.png",
+   "gt_label": 3,
+   "split": "dev",
+   "height_px": 364,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00044_p4",
+   "image": "rgb/images/FudanPed00044.png",
+   "box": [
+    435,
+    156,
+    500,
+    401
+   ],
+   "gt": "rgb/gt/FudanPed00044_mask.png",
+   "gt_label": 4,
+   "split": "dev",
+   "height_px": 246,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00045_p1",
+   "image": "rgb/images/FudanPed00045.png",
+   "box": [
+    197,
+    197,
+    293,
+    480
+   ],
+   "gt": "rgb/gt/FudanPed00045_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 284,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00045_p2",
+   "image": "rgb/images/FudanPed00045.png",
+   "box": [
+    318,
+    200,
+    403,
+    498
+   ],
+   "gt": "rgb/gt/FudanPed00045_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 299,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00045_p3",
+   "image": "rgb/images/FudanPed00045.png",
+   "box": [
+    394,
+    211,
+    468,
+    494
+   ],
+   "gt": "rgb/gt/FudanPed00045_mask.png",
+   "gt_label": 3,
+   "split": "dev",
+   "height_px": 284,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00046_p1",
+   "image": "rgb/images/FudanPed00046.png",
+   "box": [
+    177,
+    122,
+    270,
+    409
+   ],
+   "gt": "rgb/gt/FudanPed00046_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 288,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00046_p2",
+   "image": "rgb/images/FudanPed00046.png",
+   "box": [
+    298,
+    113,
+    369,
+    334
+   ],
+   "gt": "rgb/gt/FudanPed00046_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 222,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00046_p3",
+   "image": "rgb/images/FudanPed00046.png",
+   "box": [
+    445,
+    103,
+    506,
+    314
+   ],
+   "gt": "rgb/gt/FudanPed00046_mask.png",
+   "gt_label": 3,
+   "split": "dev",
+   "height_px": 212,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00046_p4",
+   "image": "rgb/images/FudanPed00046.png",
+   "box": [
+    520,
+    118,
+    564,
+    257
+   ],
+   "gt": "rgb/gt/FudanPed00046_mask.png",
+   "gt_label": 4,
+   "split": "dev",
+   "height_px": 140,
+   "size": "medium",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00047_p1",
+   "image": "rgb/images/FudanPed00047.png",
+   "box": [
+    271,
+    197,
+    370,
+    481
+   ],
+   "gt": "rgb/gt/FudanPed00047_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 285,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00047_p2",
+   "image": "rgb/images/FudanPed00047.png",
+   "box": [
+    30,
+    194,
+    89,
+    426
+   ],
+   "gt": "rgb/gt/FudanPed00047_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 233,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00047_p3",
+   "image": "rgb/images/FudanPed00047.png",
+   "box": [
+    383,
+    184,
+    429,
+    297
+   ],
+   "gt": "rgb/gt/FudanPed00047_mask.png",
+   "gt_label": 3,
+   "split": "dev",
+   "height_px": 114,
+   "size": "medium",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00048_p1",
+   "image": "rgb/images/FudanPed00048.png",
+   "box": [
+    5,
+    241,
+    83,
+    534
+   ],
+   "gt": "rgb/gt/FudanPed00048_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 294,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00048_p2",
+   "image": "rgb/images/FudanPed00048.png",
+   "box": [
+    78,
+    230,
+    143,
+    454
+   ],
+   "gt": "rgb/gt/FudanPed00048_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 225,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00048_p3",
+   "image": "rgb/images/FudanPed00048.png",
+   "box": [
+    157,
+    218,
+    250,
+    506
+   ],
+   "gt": "rgb/gt/FudanPed00048_mask.png",
+   "gt_label": 3,
+   "split": "dev",
+   "height_px": 289,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00048_p4",
+   "image": "rgb/images/FudanPed00048.png",
+   "box": [
+    459,
+    262,
+    579,
+    543
+   ],
+   "gt": "rgb/gt/FudanPed00048_mask.png",
+   "gt_label": 4,
+   "split": "dev",
+   "height_px": 282,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00049_p1",
+   "image": "rgb/images/FudanPed00049.png",
+   "box": [
+    126,
+    122,
+    212,
+    411
+   ],
+   "gt": "rgb/gt/FudanPed00049_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 290,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00049_p2",
+   "image": "rgb/images/FudanPed00049.png",
+   "box": [
+    213,
+    105,
+    316,
+    391
+   ],
+   "gt": "rgb/gt/FudanPed00049_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 287,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00049_p3",
+   "image": "rgb/images/FudanPed00049.png",
+   "box": [
+    314,
+    106,
+    434,
+    386
+   ],
+   "gt": "rgb/gt/FudanPed00049_mask.png",
+   "gt_label": 3,
+   "split": "dev",
+   "height_px": 281,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00050_p1",
+   "image": "rgb/images/FudanPed00050.png",
+   "box": [
+    32,
+    202,
+    134,
+    483
+   ],
+   "gt": "rgb/gt/FudanPed00050_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 282,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00050_p2",
+   "image": "rgb/images/FudanPed00050.png",
+   "box": [
+    290,
+    204,
+    368,
+    411
+   ],
+   "gt": "rgb/gt/FudanPed00050_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 208,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00051_p1",
+   "image": "rgb/images/FudanPed00051.png",
+   "box": [
+    125,
+    190,
+    217,
+    475
+   ],
+   "gt": "rgb/gt/FudanPed00051_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 286,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00052_p1",
+   "image": "rgb/images/FudanPed00052.png",
+   "box": [
+    205,
+    188,
+    307,
+    491
+   ],
+   "gt": "rgb/gt/FudanPed00052_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 304,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00053_p1",
+   "image": "rgb/images/FudanPed00053.png",
+   "box": [
+    93,
+    168,
+    194,
+    431
+   ],
+   "gt": "rgb/gt/FudanPed00053_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 264,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00053_p2",
+   "image": "rgb/images/FudanPed00053.png",
+   "box": [
+    388,
+    149,
+    498,
+    452
+   ],
+   "gt": "rgb/gt/FudanPed00053_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 304,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00054_p1",
+   "image": "rgb/images/FudanPed00054.png",
+   "box": [
+    96,
+    134,
+    181,
+    417
+   ],
+   "gt": "rgb/gt/FudanPed00054_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 284,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00054_p2",
+   "image": "rgb/images/FudanPed00054.png",
+   "box": [
+    286,
+    113,
+    357,
+    331
+   ],
+   "gt": "rgb/gt/FudanPed00054_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 219,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00054_p3",
+   "image": "rgb/images/FudanPed00054.png",
+   "box": [
+    363,
+    120,
+    436,
+    328
+   ],
+   "gt": "rgb/gt/FudanPed00054_mask.png",
+   "gt_label": 3,
+   "split": "dev",
+   "height_px": 209,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00055_p1",
+   "image": "rgb/images/FudanPed00055.png",
+   "box": [
+    147,
+    177,
+    276,
+    529
+   ],
+   "gt": "rgb/gt/FudanPed00055_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 353,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00056_p1",
+   "image": "rgb/images/FudanPed00056.png",
+   "box": [
+    438,
+    246,
+    536,
+    521
+   ],
+   "gt": "rgb/gt/FudanPed00056_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 276,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00056_p2",
+   "image": "rgb/images/FudanPed00056.png",
+   "box": [
+    199,
+    258,
+    269,
+    528
+   ],
+   "gt": "rgb/gt/FudanPed00056_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 271,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00056_p3",
+   "image": "rgb/images/FudanPed00056.png",
+   "box": [
+    251,
+    255,
+    373,
+    527
+   ],
+   "gt": "rgb/gt/FudanPed00056_mask.png",
+   "gt_label": 3,
+   "split": "dev",
+   "height_px": 273,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00057_p1",
+   "image": "rgb/images/FudanPed00057.png",
+   "box": [
+    21,
+    90,
+    142,
+    405
+   ],
+   "gt": "rgb/gt/FudanPed00057_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 316,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00057_p2",
+   "image": "rgb/images/FudanPed00057.png",
+   "box": [
+    130,
+    92,
+    204,
+    357
+   ],
+   "gt": "rgb/gt/FudanPed00057_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 266,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00057_p3",
+   "image": "rgb/images/FudanPed00057.png",
+   "box": [
+    236,
+    82,
+    311,
+    355
+   ],
+   "gt": "rgb/gt/FudanPed00057_mask.png",
+   "gt_label": 3,
+   "split": "dev",
+   "height_px": 274,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00057_p4",
+   "image": "rgb/images/FudanPed00057.png",
+   "box": [
+    342,
+    116,
+    387,
+    266
+   ],
+   "gt": "rgb/gt/FudanPed00057_mask.png",
+   "gt_label": 4,
+   "split": "dev",
+   "height_px": 151,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00057_p5",
+   "image": "rgb/images/FudanPed00057.png",
+   "box": [
+    385,
+    115,
+    426,
+    249
+   ],
+   "gt": "rgb/gt/FudanPed00057_mask.png",
+   "gt_label": 5,
+   "split": "dev",
+   "height_px": 135,
+   "size": "medium",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00058_p1",
+   "image": "rgb/images/FudanPed00058.png",
+   "box": [
+    144,
+    91,
+    260,
+    462
+   ],
+   "gt": "rgb/gt/FudanPed00058_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 372,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00058_p2",
+   "image": "rgb/images/FudanPed00058.png",
+   "box": [
+    42,
+    122,
+    63,
+    210
+   ],
+   "gt": "rgb/gt/FudanPed00058_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 89,
+   "size": "medium",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00058_p3",
+   "image": "rgb/images/FudanPed00058.png",
+   "box": [
+    288,
+    101,
+    340,
+    279
+   ],
+   "gt": "rgb/gt/FudanPed00058_mask.png",
+   "gt_label": 3,
+   "split": "dev",
+   "height_px": 179,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00058_p4",
+   "image": "rgb/images/FudanPed00058.png",
+   "box": [
+    352,
+    96,
+    405,
+    275
+   ],
+   "gt": "rgb/gt/FudanPed00058_mask.png",
+   "gt_label": 4,
+   "split": "dev",
+   "height_px": 180,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00058_p5",
+   "image": "rgb/images/FudanPed00058.png",
+   "box": [
+    426,
+    125,
+    445,
+    181
+   ],
+   "gt": "rgb/gt/FudanPed00058_mask.png",
+   "gt_label": 5,
+   "split": "dev",
+   "height_px": 57,
+   "size": "small",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00058_p6",
+   "image": "rgb/images/FudanPed00058.png",
+   "box": [
+    461,
+    125,
+    473,
+    170
+   ],
+   "gt": "rgb/gt/FudanPed00058_mask.png",
+   "gt_label": 6,
+   "split": "dev",
+   "height_px": 46,
+   "size": "small",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00058_p7",
+   "image": "rgb/images/FudanPed00058.png",
+   "box": [
+    472,
+    132,
+    488,
+    182
+   ],
+   "gt": "rgb/gt/FudanPed00058_mask.png",
+   "gt_label": 7,
+   "split": "dev",
+   "height_px": 51,
+   "size": "small",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00058_p8",
+   "image": "rgb/images/FudanPed00058.png",
+   "box": [
+    491,
+    120,
+    516,
+    201
+   ],
+   "gt": "rgb/gt/FudanPed00058_mask.png",
+   "gt_label": 8,
+   "split": "dev",
+   "height_px": 82,
+   "size": "medium",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00059_p1",
+   "image": "rgb/images/FudanPed00059.png",
+   "box": [
+    34,
+    53,
+    134,
+    329
+   ],
+   "gt": "rgb/gt/FudanPed00059_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 277,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00059_p2",
+   "image": "rgb/images/FudanPed00059.png",
+   "box": [
+    158,
+    35,
+    251,
+    328
+   ],
+   "gt": "rgb/gt/FudanPed00059_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 294,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00059_p3",
+   "image": "rgb/images/FudanPed00059.png",
+   "box": [
+    269,
+    44,
+    379,
+    327
+   ],
+   "gt": "rgb/gt/FudanPed00059_mask.png",
+   "gt_label": 3,
+   "split": "dev",
+   "height_px": 284,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00060_p1",
+   "image": "rgb/images/FudanPed00060.png",
+   "box": [
+    187,
+    140,
+    290,
+    426
+   ],
+   "gt": "rgb/gt/FudanPed00060_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 287,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00060_p2",
+   "image": "rgb/images/FudanPed00060.png",
+   "box": [
+    292,
+    129,
+    383,
+    429
+   ],
+   "gt": "rgb/gt/FudanPed00060_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 301,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00060_p3",
+   "image": "rgb/images/FudanPed00060.png",
+   "box": [
+    394,
+    148,
+    497,
+    426
+   ],
+   "gt": "rgb/gt/FudanPed00060_mask.png",
+   "gt_label": 3,
+   "split": "dev",
+   "height_px": 279,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00061_p1",
+   "image": "rgb/images/FudanPed00061.png",
+   "box": [
+    164,
+    69,
+    265,
+    352
+   ],
+   "gt": "rgb/gt/FudanPed00061_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 284,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00061_p2",
+   "image": "rgb/images/FudanPed00061.png",
+   "box": [
+    342,
+    85,
+    428,
+    380
+   ],
+   "gt": "rgb/gt/FudanPed00061_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 296,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00061_p3",
+   "image": "rgb/images/FudanPed00061.png",
+   "box": [
+    405,
+    84,
+    530,
+    386
+   ],
+   "gt": "rgb/gt/FudanPed00061_mask.png",
+   "gt_label": 3,
+   "split": "dev",
+   "height_px": 303,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00062_p1",
+   "image": "rgb/images/FudanPed00062.png",
+   "box": [
+    174,
+    24,
+    254,
+    320
+   ],
+   "gt": "rgb/gt/FudanPed00062_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 297,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00062_p2",
+   "image": "rgb/images/FudanPed00062.png",
+   "box": [
+    290,
+    33,
+    376,
+    329
+   ],
+   "gt": "rgb/gt/FudanPed00062_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 297,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00063_p1",
+   "image": "rgb/images/FudanPed00063.png",
+   "box": [
+    28,
+    37,
+    113,
+    331
+   ],
+   "gt": "rgb/gt/FudanPed00063_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 295,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00063_p2",
+   "image": "rgb/images/FudanPed00063.png",
+   "box": [
+    155,
+    41,
+    261,
+    328
+   ],
+   "gt": "rgb/gt/FudanPed00063_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 288,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00063_p3",
+   "image": "rgb/images/FudanPed00063.png",
+   "box": [
+    311,
+    53,
+    329,
+    98
+   ],
+   "gt": "rgb/gt/FudanPed00063_mask.png",
+   "gt_label": 3,
+   "split": "dev",
+   "height_px": 46,
+   "size": "small",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00063_p4",
+   "image": "rgb/images/FudanPed00063.png",
+   "box": [
+    296,
+    53,
+    302,
+    72
+   ],
+   "gt": "rgb/gt/FudanPed00063_mask.png",
+   "gt_label": 4,
+   "split": "dev",
+   "height_px": 20,
+   "size": "small",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00063_p5",
+   "image": "rgb/images/FudanPed00063.png",
+   "box": [
+    304,
+    52,
+    309,
+    72
+   ],
+   "gt": "rgb/gt/FudanPed00063_mask.png",
+   "gt_label": 5,
+   "split": "dev",
+   "height_px": 21,
+   "size": "small",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00064_p1",
+   "image": "rgb/images/FudanPed00064.png",
+   "box": [
+    140,
+    97,
+    239,
+    386
+   ],
+   "gt": "rgb/gt/FudanPed00064_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 290,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00064_p2",
+   "image": "rgb/images/FudanPed00064.png",
+   "box": [
+    316,
+    100,
+    399,
+    394
+   ],
+   "gt": "rgb/gt/FudanPed00064_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 295,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00064_p3",
+   "image": "rgb/images/FudanPed00064.png",
+   "box": [
+    399,
+    111,
+    516,
+    406
+   ],
+   "gt": "rgb/gt/FudanPed00064_mask.png",
+   "gt_label": 3,
+   "split": "dev",
+   "height_px": 296,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00065_p1",
+   "image": "rgb/images/FudanPed00065.png",
+   "box": [
+    28,
+    68,
+    146,
+    381
+   ],
+   "gt": "rgb/gt/FudanPed00065_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 314,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00065_p2",
+   "image": "rgb/images/FudanPed00065.png",
+   "box": [
+    146,
+    83,
+    241,
+    384
+   ],
+   "gt": "rgb/gt/FudanPed00065_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 302,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00065_p3",
+   "image": "rgb/images/FudanPed00065.png",
+   "box": [
+    233,
+    69,
+    310,
+    392
+   ],
+   "gt": "rgb/gt/FudanPed00065_mask.png",
+   "gt_label": 3,
+   "split": "dev",
+   "height_px": 324,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00065_p4",
+   "image": "rgb/images/FudanPed00065.png",
+   "box": [
+    341,
+    87,
+    429,
+    350
+   ],
+   "gt": "rgb/gt/FudanPed00065_mask.png",
+   "gt_label": 4,
+   "split": "dev",
+   "height_px": 264,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00065_p5",
+   "image": "rgb/images/FudanPed00065.png",
+   "box": [
+    12,
+    57,
+    63,
+    182
+   ],
+   "gt": "rgb/gt/FudanPed00065_mask.png",
+   "gt_label": 5,
+   "split": "dev",
+   "height_px": 126,
+   "size": "medium",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00066_p1",
+   "image": "rgb/images/FudanPed00066.png",
+   "box": [
+    247,
+    49,
+    328,
+    350
+   ],
+   "gt": "rgb/gt/FudanPed00066_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 302,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00067_p1",
+   "image": "rgb/images/FudanPed00067.png",
+   "box": [
+    61,
+    78,
+    183,
+    374
+   ],
+   "gt": "rgb/gt/FudanPed00067_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 297,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00068_p1",
+   "image": "rgb/images/FudanPed00068.png",
+   "box": [
+    248,
+    65,
+    317,
+    360
+   ],
+   "gt": "rgb/gt/FudanPed00068_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 296,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00069_p1",
+   "image": "rgb/images/FudanPed00069.png",
+   "box": [
+    214,
+    69,
+    314,
+    362
+   ],
+   "gt": "rgb/gt/FudanPed00069_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 294,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00070_p1",
+   "image": "rgb/images/FudanPed00070.png",
+   "box": [
+    287,
+    69,
+    369,
+    363
+   ],
+   "gt": "rgb/gt/FudanPed00070_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 295,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00071_p1",
+   "image": "rgb/images/FudanPed00071.png",
+   "box": [
+    120,
+    43,
+    245,
+    329
+   ],
+   "gt": "rgb/gt/FudanPed00071_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 287,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00071_p2",
+   "image": "rgb/images/FudanPed00071.png",
+   "box": [
+    255,
+    36,
+    338,
+    347
+   ],
+   "gt": "rgb/gt/FudanPed00071_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 312,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00071_p3",
+   "image": "rgb/images/FudanPed00071.png",
+   "box": [
+    225,
+    51,
+    254,
+    118
+   ],
+   "gt": "rgb/gt/FudanPed00071_mask.png",
+   "gt_label": 3,
+   "split": "dev",
+   "height_px": 68,
+   "size": "medium",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00072_p1",
+   "image": "rgb/images/FudanPed00072.png",
+   "box": [
+    47,
+    39,
+    138,
+    331
+   ],
+   "gt": "rgb/gt/FudanPed00072_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 293,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00073_p1",
+   "image": "rgb/images/FudanPed00073.png",
+   "box": [
+    55,
+    65,
+    158,
+    359
+   ],
+   "gt": "rgb/gt/FudanPed00073_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 295,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00073_p2",
+   "image": "rgb/images/FudanPed00073.png",
+   "box": [
+    192,
+    58,
+    288,
+    351
+   ],
+   "gt": "rgb/gt/FudanPed00073_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 294,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00074_p1",
+   "image": "rgb/images/FudanPed00074.png",
+   "box": [
+    47,
+    50,
+    125,
+    350
+   ],
+   "gt": "rgb/gt/FudanPed00074_mask.png",
+   "gt_label": 1,
+   "split": "dev",
+   "height_px": 301,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "FudanPed00074_p2",
+   "image": "rgb/images/FudanPed00074.png",
+   "box": [
+    177,
+    60,
+    255,
+    344
+   ],
+   "gt": "rgb/gt/FudanPed00074_mask.png",
+   "gt_label": 2,
+   "split": "dev",
+   "height_px": 285,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00001_p1",
+   "image": "rgb/images/PennPed00001.png",
+   "box": [
+    82,
+    65,
+    196,
+    352
+   ],
+   "gt": "rgb/gt/PennPed00001_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 288,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00001_p2",
+   "image": "rgb/images/PennPed00001.png",
+   "box": [
+    264,
+    74,
+    354,
+    337
+   ],
+   "gt": "rgb/gt/PennPed00001_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 264,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00001_p3",
+   "image": "rgb/images/PennPed00001.png",
+   "box": [
+    402,
+    37,
+    500,
+    347
+   ],
+   "gt": "rgb/gt/PennPed00001_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 311,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00001_p4",
+   "image": "rgb/images/PennPed00001.png",
+   "box": [
+    513,
+    64,
+    609,
+    317
+   ],
+   "gt": "rgb/gt/PennPed00001_mask.png",
+   "gt_label": 4,
+   "split": "test",
+   "height_px": 254,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00001_p5",
+   "image": "rgb/images/PennPed00001.png",
+   "box": [
+    205,
+    24,
+    265,
+    195
+   ],
+   "gt": "rgb/gt/PennPed00001_mask.png",
+   "gt_label": 5,
+   "split": "test",
+   "height_px": 172,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00002_p1",
+   "image": "rgb/images/PennPed00002.png",
+   "box": [
+    8,
+    83,
+    96,
+    303
+   ],
+   "gt": "rgb/gt/PennPed00002_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 221,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00002_p2",
+   "image": "rgb/images/PennPed00002.png",
+   "box": [
+    82,
+    44,
+    164,
+    297
+   ],
+   "gt": "rgb/gt/PennPed00002_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 254,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00002_p3",
+   "image": "rgb/images/PennPed00002.png",
+   "box": [
+    267,
+    83,
+    369,
+    297
+   ],
+   "gt": "rgb/gt/PennPed00002_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 215,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00002_p4",
+   "image": "rgb/images/PennPed00002.png",
+   "box": [
+    362,
+    32,
+    515,
+    334
+   ],
+   "gt": "rgb/gt/PennPed00002_mask.png",
+   "gt_label": 4,
+   "split": "test",
+   "height_px": 303,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00002_p5",
+   "image": "rgb/images/PennPed00002.png",
+   "box": [
+    575,
+    74,
+    712,
+    361
+   ],
+   "gt": "rgb/gt/PennPed00002_mask.png",
+   "gt_label": 5,
+   "split": "test",
+   "height_px": 288,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00002_p6",
+   "image": "rgb/images/PennPed00002.png",
+   "box": [
+    516,
+    91,
+    607,
+    299
+   ],
+   "gt": "rgb/gt/PennPed00002_mask.png",
+   "gt_label": 6,
+   "split": "test",
+   "height_px": 209,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00003_p1",
+   "image": "rgb/images/PennPed00003.png",
+   "box": [
+    7,
+    32,
+    173,
+    364
+   ],
+   "gt": "rgb/gt/PennPed00003_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 333,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00003_p2",
+   "image": "rgb/images/PennPed00003.png",
+   "box": [
+    451,
+    63,
+    530,
+    352
+   ],
+   "gt": "rgb/gt/PennPed00003_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 290,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00003_p3",
+   "image": "rgb/images/PennPed00003.png",
+   "box": [
+    530,
+    90,
+    660,
+    380
+   ],
+   "gt": "rgb/gt/PennPed00003_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 291,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00004_p1",
+   "image": "rgb/images/PennPed00004.png",
+   "box": [
+    66,
+    60,
+    169,
+    409
+   ],
+   "gt": "rgb/gt/PennPed00004_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 350,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00004_p2",
+   "image": "rgb/images/PennPed00004.png",
+   "box": [
+    154,
+    90,
+    252,
+    384
+   ],
+   "gt": "rgb/gt/PennPed00004_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 295,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00004_p3",
+   "image": "rgb/images/PennPed00004.png",
+   "box": [
+    227,
+    93,
+    324,
+    390
+   ],
+   "gt": "rgb/gt/PennPed00004_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 298,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00004_p4",
+   "image": "rgb/images/PennPed00004.png",
+   "box": [
+    416,
+    100,
+    515,
+    390
+   ],
+   "gt": "rgb/gt/PennPed00004_mask.png",
+   "gt_label": 4,
+   "split": "test",
+   "height_px": 291,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00004_p5",
+   "image": "rgb/images/PennPed00004.png",
+   "box": [
+    594,
+    111,
+    733,
+    396
+   ],
+   "gt": "rgb/gt/PennPed00004_mask.png",
+   "gt_label": 5,
+   "split": "test",
+   "height_px": 286,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00005_p1",
+   "image": "rgb/images/PennPed00005.png",
+   "box": [
+    67,
+    129,
+    158,
+    404
+   ],
+   "gt": "rgb/gt/PennPed00005_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 276,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00005_p2",
+   "image": "rgb/images/PennPed00005.png",
+   "box": [
+    164,
+    153,
+    251,
+    409
+   ],
+   "gt": "rgb/gt/PennPed00005_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 257,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00005_p3",
+   "image": "rgb/images/PennPed00005.png",
+   "box": [
+    262,
+    143,
+    414,
+    438
+   ],
+   "gt": "rgb/gt/PennPed00005_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 296,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00005_p4",
+   "image": "rgb/images/PennPed00005.png",
+   "box": [
+    539,
+    168,
+    665,
+    439
+   ],
+   "gt": "rgb/gt/PennPed00005_mask.png",
+   "gt_label": 4,
+   "split": "test",
+   "height_px": 272,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00005_p5",
+   "image": "rgb/images/PennPed00005.png",
+   "box": [
+    601,
+    155,
+    700,
+    395
+   ],
+   "gt": "rgb/gt/PennPed00005_mask.png",
+   "gt_label": 5,
+   "split": "test",
+   "height_px": 241,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00006_p1",
+   "image": "rgb/images/PennPed00006.png",
+   "box": [
+    110,
+    71,
+    198,
+    411
+   ],
+   "gt": "rgb/gt/PennPed00006_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 341,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00006_p2",
+   "image": "rgb/images/PennPed00006.png",
+   "box": [
+    230,
+    95,
+    328,
+    387
+   ],
+   "gt": "rgb/gt/PennPed00006_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 293,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00006_p3",
+   "image": "rgb/images/PennPed00006.png",
+   "box": [
+    442,
+    107,
+    607,
+    434
+   ],
+   "gt": "rgb/gt/PennPed00006_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 328,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00006_p4",
+   "image": "rgb/images/PennPed00006.png",
+   "box": [
+    2,
+    101,
+    68,
+    396
+   ],
+   "gt": "rgb/gt/PennPed00006_mask.png",
+   "gt_label": 4,
+   "split": "test",
+   "height_px": 296,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00007_p1",
+   "image": "rgb/images/PennPed00007.png",
+   "box": [
+    41,
+    59,
+    164,
+    349
+   ],
+   "gt": "rgb/gt/PennPed00007_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 291,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00007_p2",
+   "image": "rgb/images/PennPed00007.png",
+   "box": [
+    126,
+    82,
+    200,
+    358
+   ],
+   "gt": "rgb/gt/PennPed00007_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 277,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00007_p3",
+   "image": "rgb/images/PennPed00007.png",
+   "box": [
+    186,
+    75,
+    308,
+    368
+   ],
+   "gt": "rgb/gt/PennPed00007_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 294,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00007_p4",
+   "image": "rgb/images/PennPed00007.png",
+   "box": [
+    298,
+    75,
+    380,
+    399
+   ],
+   "gt": "rgb/gt/PennPed00007_mask.png",
+   "gt_label": 4,
+   "split": "test",
+   "height_px": 325,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00007_p5",
+   "image": "rgb/images/PennPed00007.png",
+   "box": [
+    425,
+    67,
+    526,
+    342
+   ],
+   "gt": "rgb/gt/PennPed00007_mask.png",
+   "gt_label": 5,
+   "split": "test",
+   "height_px": 276,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00008_p1",
+   "image": "rgb/images/PennPed00008.png",
+   "box": [
+    46,
+    70,
+    176,
+    365
+   ],
+   "gt": "rgb/gt/PennPed00008_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 296,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00008_p2",
+   "image": "rgb/images/PennPed00008.png",
+   "box": [
+    198,
+    76,
+    304,
+    328
+   ],
+   "gt": "rgb/gt/PennPed00008_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 253,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00008_p3",
+   "image": "rgb/images/PennPed00008.png",
+   "box": [
+    255,
+    73,
+    393,
+    344
+   ],
+   "gt": "rgb/gt/PennPed00008_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 272,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00008_p4",
+   "image": "rgb/images/PennPed00008.png",
+   "box": [
+    342,
+    52,
+    420,
+    277
+   ],
+   "gt": "rgb/gt/PennPed00008_mask.png",
+   "gt_label": 4,
+   "split": "test",
+   "height_px": 226,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00009_p1",
+   "image": "rgb/images/PennPed00009.png",
+   "box": [
+    46,
+    84,
+    146,
+    291
+   ],
+   "gt": "rgb/gt/PennPed00009_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 208,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00009_p2",
+   "image": "rgb/images/PennPed00009.png",
+   "box": [
+    162,
+    86,
+    239,
+    347
+   ],
+   "gt": "rgb/gt/PennPed00009_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 262,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00009_p3",
+   "image": "rgb/images/PennPed00009.png",
+   "box": [
+    224,
+    85,
+    299,
+    306
+   ],
+   "gt": "rgb/gt/PennPed00009_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 222,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00009_p4",
+   "image": "rgb/images/PennPed00009.png",
+   "box": [
+    315,
+    80,
+    390,
+    368
+   ],
+   "gt": "rgb/gt/PennPed00009_mask.png",
+   "gt_label": 4,
+   "split": "test",
+   "height_px": 289,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00009_p5",
+   "image": "rgb/images/PennPed00009.png",
+   "box": [
+    374,
+    99,
+    470,
+    350
+   ],
+   "gt": "rgb/gt/PennPed00009_mask.png",
+   "gt_label": 5,
+   "split": "test",
+   "height_px": 252,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00009_p6",
+   "image": "rgb/images/PennPed00009.png",
+   "box": [
+    469,
+    93,
+    558,
+    394
+   ],
+   "gt": "rgb/gt/PennPed00009_mask.png",
+   "gt_label": 6,
+   "split": "test",
+   "height_px": 302,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00009_p7",
+   "image": "rgb/images/PennPed00009.png",
+   "box": [
+    532,
+    89,
+    604,
+    375
+   ],
+   "gt": "rgb/gt/PennPed00009_mask.png",
+   "gt_label": 7,
+   "split": "test",
+   "height_px": 287,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00010_p1",
+   "image": "rgb/images/PennPed00010.png",
+   "box": [
+    17,
+    58,
+    102,
+    339
+   ],
+   "gt": "rgb/gt/PennPed00010_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 282,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00010_p2",
+   "image": "rgb/images/PennPed00010.png",
+   "box": [
+    185,
+    55,
+    261,
+    336
+   ],
+   "gt": "rgb/gt/PennPed00010_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 282,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00010_p3",
+   "image": "rgb/images/PennPed00010.png",
+   "box": [
+    308,
+    140,
+    436,
+    492
+   ],
+   "gt": "rgb/gt/PennPed00010_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 353,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00010_p4",
+   "image": "rgb/images/PennPed00010.png",
+   "box": [
+    474,
+    75,
+    618,
+    450
+   ],
+   "gt": "rgb/gt/PennPed00010_mask.png",
+   "gt_label": 4,
+   "split": "test",
+   "height_px": 376,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00010_p5",
+   "image": "rgb/images/PennPed00010.png",
+   "box": [
+    391,
+    57,
+    484,
+    420
+   ],
+   "gt": "rgb/gt/PennPed00010_mask.png",
+   "gt_label": 5,
+   "split": "test",
+   "height_px": 364,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00010_p6",
+   "image": "rgb/images/PennPed00010.png",
+   "box": [
+    562,
+    35,
+    680,
+    393
+   ],
+   "gt": "rgb/gt/PennPed00010_mask.png",
+   "gt_label": 6,
+   "split": "test",
+   "height_px": 359,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00011_p1",
+   "image": "rgb/images/PennPed00011.png",
+   "box": [
+    91,
+    61,
+    235,
+    343
+   ],
+   "gt": "rgb/gt/PennPed00011_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 283,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00011_p2",
+   "image": "rgb/images/PennPed00011.png",
+   "box": [
+    241,
+    51,
+    300,
+    354
+   ],
+   "gt": "rgb/gt/PennPed00011_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 304,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00012_p1",
+   "image": "rgb/images/PennPed00012.png",
+   "box": [
+    113,
+    121,
+    211,
+    402
+   ],
+   "gt": "rgb/gt/PennPed00012_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 282,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00013_p1",
+   "image": "rgb/images/PennPed00013.png",
+   "box": [
+    97,
+    78,
+    209,
+    358
+   ],
+   "gt": "rgb/gt/PennPed00013_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 281,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00013_p2",
+   "image": "rgb/images/PennPed00013.png",
+   "box": [
+    258,
+    95,
+    363,
+    358
+   ],
+   "gt": "rgb/gt/PennPed00013_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 264,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00013_p3",
+   "image": "rgb/images/PennPed00013.png",
+   "box": [
+    383,
+    80,
+    497,
+    354
+   ],
+   "gt": "rgb/gt/PennPed00013_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 275,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00013_p4",
+   "image": "rgb/images/PennPed00013.png",
+   "box": [
+    214,
+    90,
+    256,
+    192
+   ],
+   "gt": "rgb/gt/PennPed00013_mask.png",
+   "gt_label": 4,
+   "split": "test",
+   "height_px": 103,
+   "size": "medium",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00014_p1",
+   "image": "rgb/images/PennPed00014.png",
+   "box": [
+    126,
+    39,
+    205,
+    228
+   ],
+   "gt": "rgb/gt/PennPed00014_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 190,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00014_p2",
+   "image": "rgb/images/PennPed00014.png",
+   "box": [
+    208,
+    68,
+    311,
+    336
+   ],
+   "gt": "rgb/gt/PennPed00014_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 269,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00014_p3",
+   "image": "rgb/images/PennPed00014.png",
+   "box": [
+    353,
+    59,
+    447,
+    336
+   ],
+   "gt": "rgb/gt/PennPed00014_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 278,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00014_p4",
+   "image": "rgb/images/PennPed00014.png",
+   "box": [
+    285,
+    40,
+    352,
+    224
+   ],
+   "gt": "rgb/gt/PennPed00014_mask.png",
+   "gt_label": 4,
+   "split": "test",
+   "height_px": 185,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00015_p1",
+   "image": "rgb/images/PennPed00015.png",
+   "box": [
+    122,
+    97,
+    279,
+    413
+   ],
+   "gt": "rgb/gt/PennPed00015_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 317,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00015_p2",
+   "image": "rgb/images/PennPed00015.png",
+   "box": [
+    285,
+    90,
+    447,
+    377
+   ],
+   "gt": "rgb/gt/PennPed00015_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 288,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00015_p3",
+   "image": "rgb/images/PennPed00015.png",
+   "box": [
+    748,
+    93,
+    833,
+    381
+   ],
+   "gt": "rgb/gt/PennPed00015_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 289,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00016_p1",
+   "image": "rgb/images/PennPed00016.png",
+   "box": [
+    85,
+    50,
+    145,
+    361
+   ],
+   "gt": "rgb/gt/PennPed00016_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 312,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00016_p2",
+   "image": "rgb/images/PennPed00016.png",
+   "box": [
+    235,
+    92,
+    328,
+    381
+   ],
+   "gt": "rgb/gt/PennPed00016_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 290,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00016_p3",
+   "image": "rgb/images/PennPed00016.png",
+   "box": [
+    467,
+    65,
+    578,
+    366
+   ],
+   "gt": "rgb/gt/PennPed00016_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 302,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00017_p1",
+   "image": "rgb/images/PennPed00017.png",
+   "box": [
+    114,
+    49,
+    203,
+    386
+   ],
+   "gt": "rgb/gt/PennPed00017_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 338,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00017_p2",
+   "image": "rgb/images/PennPed00017.png",
+   "box": [
+    258,
+    48,
+    397,
+    335
+   ],
+   "gt": "rgb/gt/PennPed00017_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 288,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00018_p1",
+   "image": "rgb/images/PennPed00018.png",
+   "box": [
+    64,
+    31,
+    144,
+    326
+   ],
+   "gt": "rgb/gt/PennPed00018_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 296,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00018_p2",
+   "image": "rgb/images/PennPed00018.png",
+   "box": [
+    180,
+    68,
+    261,
+    307
+   ],
+   "gt": "rgb/gt/PennPed00018_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 240,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00019_p1",
+   "image": "rgb/images/PennPed00019.png",
+   "box": [
+    16,
+    77,
+    105,
+    355
+   ],
+   "gt": "rgb/gt/PennPed00019_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 279,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00019_p2",
+   "image": "rgb/images/PennPed00019.png",
+   "box": [
+    159,
+    69,
+    248,
+    360
+   ],
+   "gt": "rgb/gt/PennPed00019_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 292,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00019_p3",
+   "image": "rgb/images/PennPed00019.png",
+   "box": [
+    314,
+    59,
+    389,
+    363
+   ],
+   "gt": "rgb/gt/PennPed00019_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 305,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00019_p4",
+   "image": "rgb/images/PennPed00019.png",
+   "box": [
+    367,
+    46,
+    473,
+    369
+   ],
+   "gt": "rgb/gt/PennPed00019_mask.png",
+   "gt_label": 4,
+   "split": "test",
+   "height_px": 324,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00019_p5",
+   "image": "rgb/images/PennPed00019.png",
+   "box": [
+    463,
+    74,
+    538,
+    361
+   ],
+   "gt": "rgb/gt/PennPed00019_mask.png",
+   "gt_label": 5,
+   "split": "test",
+   "height_px": 288,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00019_p6",
+   "image": "rgb/images/PennPed00019.png",
+   "box": [
+    524,
+    79,
+    638,
+    374
+   ],
+   "gt": "rgb/gt/PennPed00019_mask.png",
+   "gt_label": 6,
+   "split": "test",
+   "height_px": 296,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00019_p7",
+   "image": "rgb/images/PennPed00019.png",
+   "box": [
+    599,
+    77,
+    703,
+    374
+   ],
+   "gt": "rgb/gt/PennPed00019_mask.png",
+   "gt_label": 7,
+   "split": "test",
+   "height_px": 298,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00020_p1",
+   "image": "rgb/images/PennPed00020.png",
+   "box": [
+    141,
+    120,
+    263,
+    378
+   ],
+   "gt": "rgb/gt/PennPed00020_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 259,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00020_p2",
+   "image": "rgb/images/PennPed00020.png",
+   "box": [
+    386,
+    75,
+    515,
+    364
+   ],
+   "gt": "rgb/gt/PennPed00020_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 290,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00020_p3",
+   "image": "rgb/images/PennPed00020.png",
+   "box": [
+    444,
+    76,
+    606,
+    368
+   ],
+   "gt": "rgb/gt/PennPed00020_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 293,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00021_p1",
+   "image": "rgb/images/PennPed00021.png",
+   "box": [
+    67,
+    117,
+    217,
+    406
+   ],
+   "gt": "rgb/gt/PennPed00021_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 290,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00021_p2",
+   "image": "rgb/images/PennPed00021.png",
+   "box": [
+    463,
+    80,
+    587,
+    381
+   ],
+   "gt": "rgb/gt/PennPed00021_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 302,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00021_p3",
+   "image": "rgb/images/PennPed00021.png",
+   "box": [
+    558,
+    110,
+    680,
+    380
+   ],
+   "gt": "rgb/gt/PennPed00021_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 271,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00022_p1",
+   "image": "rgb/images/PennPed00022.png",
+   "box": [
+    29,
+    117,
+    166,
+    412
+   ],
+   "gt": "rgb/gt/PennPed00022_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 296,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00022_p2",
+   "image": "rgb/images/PennPed00022.png",
+   "box": [
+    119,
+    148,
+    256,
+    412
+   ],
+   "gt": "rgb/gt/PennPed00022_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 265,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00022_p3",
+   "image": "rgb/images/PennPed00022.png",
+   "box": [
+    215,
+    151,
+    353,
+    415
+   ],
+   "gt": "rgb/gt/PennPed00022_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 265,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00022_p4",
+   "image": "rgb/images/PennPed00022.png",
+   "box": [
+    704,
+    128,
+    838,
+    389
+   ],
+   "gt": "rgb/gt/PennPed00022_mask.png",
+   "gt_label": 4,
+   "split": "test",
+   "height_px": 262,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00022_p5",
+   "image": "rgb/images/PennPed00022.png",
+   "box": [
+    344,
+    161,
+    423,
+    341
+   ],
+   "gt": "rgb/gt/PennPed00022_mask.png",
+   "gt_label": 5,
+   "split": "test",
+   "height_px": 181,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00023_p1",
+   "image": "rgb/images/PennPed00023.png",
+   "box": [
+    106,
+    59,
+    274,
+    362
+   ],
+   "gt": "rgb/gt/PennPed00023_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 304,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00024_p1",
+   "image": "rgb/images/PennPed00024.png",
+   "box": [
+    70,
+    57,
+    169,
+    349
+   ],
+   "gt": "rgb/gt/PennPed00024_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 293,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00025_p1",
+   "image": "rgb/images/PennPed00025.png",
+   "box": [
+    71,
+    33,
+    215,
+    309
+   ],
+   "gt": "rgb/gt/PennPed00025_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 277,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00025_p2",
+   "image": "rgb/images/PennPed00025.png",
+   "box": [
+    188,
+    150,
+    275,
+    303
+   ],
+   "gt": "rgb/gt/PennPed00025_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 154,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00025_p3",
+   "image": "rgb/images/PennPed00025.png",
+   "box": [
+    389,
+    1,
+    420,
+    70
+   ],
+   "gt": "rgb/gt/PennPed00025_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 70,
+   "size": "medium",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00026_p1",
+   "image": "rgb/images/PennPed00026.png",
+   "box": [
+    302,
+    93,
+    446,
+    381
+   ],
+   "gt": "rgb/gt/PennPed00026_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 289,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00026_p2",
+   "image": "rgb/images/PennPed00026.png",
+   "box": [
+    199,
+    119,
+    290,
+    372
+   ],
+   "gt": "rgb/gt/PennPed00026_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 254,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00027_p1",
+   "image": "rgb/images/PennPed00027.png",
+   "box": [
+    125,
+    92,
+    217,
+    362
+   ],
+   "gt": "rgb/gt/PennPed00027_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 271,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00027_p2",
+   "image": "rgb/images/PennPed00027.png",
+   "box": [
+    203,
+    80,
+    321,
+    366
+   ],
+   "gt": "rgb/gt/PennPed00027_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 287,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00027_p3",
+   "image": "rgb/images/PennPed00027.png",
+   "box": [
+    346,
+    88,
+    462,
+    341
+   ],
+   "gt": "rgb/gt/PennPed00027_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 254,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00028_p1",
+   "image": "rgb/images/PennPed00028.png",
+   "box": [
+    210,
+    49,
+    324,
+    333
+   ],
+   "gt": "rgb/gt/PennPed00028_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 285,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00029_p1",
+   "image": "rgb/images/PennPed00029.png",
+   "box": [
+    113,
+    64,
+    213,
+    369
+   ],
+   "gt": "rgb/gt/PennPed00029_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 306,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00029_p2",
+   "image": "rgb/images/PennPed00029.png",
+   "box": [
+    273,
+    97,
+    338,
+    390
+   ],
+   "gt": "rgb/gt/PennPed00029_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 294,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00029_p3",
+   "image": "rgb/images/PennPed00029.png",
+   "box": [
+    362,
+    101,
+    465,
+    387
+   ],
+   "gt": "rgb/gt/PennPed00029_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 287,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00029_p4",
+   "image": "rgb/images/PennPed00029.png",
+   "box": [
+    508,
+    102,
+    584,
+    391
+   ],
+   "gt": "rgb/gt/PennPed00029_mask.png",
+   "gt_label": 4,
+   "split": "test",
+   "height_px": 290,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00030_p1",
+   "image": "rgb/images/PennPed00030.png",
+   "box": [
+    138,
+    36,
+    252,
+    338
+   ],
+   "gt": "rgb/gt/PennPed00030_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 303,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00030_p2",
+   "image": "rgb/images/PennPed00030.png",
+   "box": [
+    2,
+    36,
+    94,
+    341
+   ],
+   "gt": "rgb/gt/PennPed00030_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 306,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00030_p3",
+   "image": "rgb/images/PennPed00030.png",
+   "box": [
+    315,
+    42,
+    447,
+    338
+   ],
+   "gt": "rgb/gt/PennPed00030_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 297,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00031_p1",
+   "image": "rgb/images/PennPed00031.png",
+   "box": [
+    243,
+    41,
+    389,
+    328
+   ],
+   "gt": "rgb/gt/PennPed00031_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 288,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00032_p1",
+   "image": "rgb/images/PennPed00032.png",
+   "box": [
+    97,
+    49,
+    202,
+    328
+   ],
+   "gt": "rgb/gt/PennPed00032_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 280,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00033_p1",
+   "image": "rgb/images/PennPed00033.png",
+   "box": [
+    31,
+    36,
+    125,
+    369
+   ],
+   "gt": "rgb/gt/PennPed00033_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 334,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00033_p2",
+   "image": "rgb/images/PennPed00033.png",
+   "box": [
+    109,
+    49,
+    213,
+    375
+   ],
+   "gt": "rgb/gt/PennPed00033_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 327,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00033_p3",
+   "image": "rgb/images/PennPed00033.png",
+   "box": [
+    391,
+    69,
+    518,
+    367
+   ],
+   "gt": "rgb/gt/PennPed00033_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 299,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00033_p4",
+   "image": "rgb/images/PennPed00033.png",
+   "box": [
+    273,
+    148,
+    388,
+    332
+   ],
+   "gt": "rgb/gt/PennPed00033_mask.png",
+   "gt_label": 4,
+   "split": "test",
+   "height_px": 185,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00034_p1",
+   "image": "rgb/images/PennPed00034.png",
+   "box": [
+    107,
+    57,
+    288,
+    390
+   ],
+   "gt": "rgb/gt/PennPed00034_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 334,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00034_p2",
+   "image": "rgb/images/PennPed00034.png",
+   "box": [
+    301,
+    62,
+    404,
+    343
+   ],
+   "gt": "rgb/gt/PennPed00034_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 282,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00034_p3",
+   "image": "rgb/images/PennPed00034.png",
+   "box": [
+    368,
+    66,
+    492,
+    352
+   ],
+   "gt": "rgb/gt/PennPed00034_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 287,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00034_p4",
+   "image": "rgb/images/PennPed00034.png",
+   "box": [
+    180,
+    62,
+    277,
+    373
+   ],
+   "gt": "rgb/gt/PennPed00034_mask.png",
+   "gt_label": 4,
+   "split": "test",
+   "height_px": 312,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00035_p1",
+   "image": "rgb/images/PennPed00035.png",
+   "box": [
+    168,
+    29,
+    274,
+    330
+   ],
+   "gt": "rgb/gt/PennPed00035_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 302,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00035_p2",
+   "image": "rgb/images/PennPed00035.png",
+   "box": [
+    366,
+    53,
+    540,
+    332
+   ],
+   "gt": "rgb/gt/PennPed00035_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 280,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00035_p3",
+   "image": "rgb/images/PennPed00035.png",
+   "box": [
+    120,
+    32,
+    207,
+    321
+   ],
+   "gt": "rgb/gt/PennPed00035_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 290,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00036_p1",
+   "image": "rgb/images/PennPed00036.png",
+   "box": [
+    55,
+    61,
+    163,
+    329
+   ],
+   "gt": "rgb/gt/PennPed00036_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 269,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00036_p2",
+   "image": "rgb/images/PennPed00036.png",
+   "box": [
+    513,
+    33,
+    635,
+    327
+   ],
+   "gt": "rgb/gt/PennPed00036_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 295,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00037_p1",
+   "image": "rgb/images/PennPed00037.png",
+   "box": [
+    228,
+    23,
+    327,
+    306
+   ],
+   "gt": "rgb/gt/PennPed00037_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 284,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00038_p1",
+   "image": "rgb/images/PennPed00038.png",
+   "box": [
+    231,
+    38,
+    367,
+    315
+   ],
+   "gt": "rgb/gt/PennPed00038_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 278,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00039_p1",
+   "image": "rgb/images/PennPed00039.png",
+   "box": [
+    325,
+    72,
+    410,
+    359
+   ],
+   "gt": "rgb/gt/PennPed00039_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 288,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00040_p1",
+   "image": "rgb/images/PennPed00040.png",
+   "box": [
+    202,
+    41,
+    317,
+    329
+   ],
+   "gt": "rgb/gt/PennPed00040_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 289,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00041_p1",
+   "image": "rgb/images/PennPed00041.png",
+   "box": [
+    352,
+    98,
+    466,
+    379
+   ],
+   "gt": "rgb/gt/PennPed00041_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 282,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00042_p1",
+   "image": "rgb/images/PennPed00042.png",
+   "box": [
+    272,
+    36,
+    378,
+    311
+   ],
+   "gt": "rgb/gt/PennPed00042_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 276,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00042_p2",
+   "image": "rgb/images/PennPed00042.png",
+   "box": [
+    402,
+    35,
+    471,
+    309
+   ],
+   "gt": "rgb/gt/PennPed00042_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 275,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00043_p1",
+   "image": "rgb/images/PennPed00043.png",
+   "box": [
+    188,
+    46,
+    296,
+    333
+   ],
+   "gt": "rgb/gt/PennPed00043_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 288,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00043_p2",
+   "image": "rgb/images/PennPed00043.png",
+   "box": [
+    331,
+    62,
+    433,
+    327
+   ],
+   "gt": "rgb/gt/PennPed00043_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 266,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00043_p3",
+   "image": "rgb/images/PennPed00043.png",
+   "box": [
+    141,
+    77,
+    198,
+    253
+   ],
+   "gt": "rgb/gt/PennPed00043_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 177,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00043_p4",
+   "image": "rgb/images/PennPed00043.png",
+   "box": [
+    281,
+    77,
+    327,
+    252
+   ],
+   "gt": "rgb/gt/PennPed00043_mask.png",
+   "gt_label": 4,
+   "split": "test",
+   "height_px": 176,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00043_p5",
+   "image": "rgb/images/PennPed00043.png",
+   "box": [
+    429,
+    72,
+    455,
+    153
+   ],
+   "gt": "rgb/gt/PennPed00043_mask.png",
+   "gt_label": 5,
+   "split": "test",
+   "height_px": 82,
+   "size": "medium",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00044_p1",
+   "image": "rgb/images/PennPed00044.png",
+   "box": [
+    70,
+    35,
+    169,
+    328
+   ],
+   "gt": "rgb/gt/PennPed00044_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 294,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00044_p2",
+   "image": "rgb/images/PennPed00044.png",
+   "box": [
+    252,
+    62,
+    335,
+    281
+   ],
+   "gt": "rgb/gt/PennPed00044_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 220,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00044_p3",
+   "image": "rgb/images/PennPed00044.png",
+   "box": [
+    331,
+    53,
+    407,
+    275
+   ],
+   "gt": "rgb/gt/PennPed00044_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 223,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00044_p4",
+   "image": "rgb/images/PennPed00044.png",
+   "box": [
+    180,
+    75,
+    224,
+    192
+   ],
+   "gt": "rgb/gt/PennPed00044_mask.png",
+   "gt_label": 4,
+   "split": "test",
+   "height_px": 118,
+   "size": "medium",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00045_p1",
+   "image": "rgb/images/PennPed00045.png",
+   "box": [
+    69,
+    63,
+    192,
+    364
+   ],
+   "gt": "rgb/gt/PennPed00045_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 302,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00045_p2",
+   "image": "rgb/images/PennPed00045.png",
+   "box": [
+    225,
+    64,
+    320,
+    359
+   ],
+   "gt": "rgb/gt/PennPed00045_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 296,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00045_p3",
+   "image": "rgb/images/PennPed00045.png",
+   "box": [
+    323,
+    66,
+    435,
+    346
+   ],
+   "gt": "rgb/gt/PennPed00045_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 281,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00045_p4",
+   "image": "rgb/images/PennPed00045.png",
+   "box": [
+    525,
+    44,
+    638,
+    347
+   ],
+   "gt": "rgb/gt/PennPed00045_mask.png",
+   "gt_label": 4,
+   "split": "test",
+   "height_px": 304,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00045_p5",
+   "image": "rgb/images/PennPed00045.png",
+   "box": [
+    424,
+    66,
+    484,
+    216
+   ],
+   "gt": "rgb/gt/PennPed00045_mask.png",
+   "gt_label": 5,
+   "split": "test",
+   "height_px": 151,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00045_p6",
+   "image": "rgb/images/PennPed00045.png",
+   "box": [
+    493,
+    61,
+    547,
+    213
+   ],
+   "gt": "rgb/gt/PennPed00045_mask.png",
+   "gt_label": 6,
+   "split": "test",
+   "height_px": 153,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00046_p1",
+   "image": "rgb/images/PennPed00046.png",
+   "box": [
+    20,
+    57,
+    110,
+    322
+   ],
+   "gt": "rgb/gt/PennPed00046_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 266,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00046_p2",
+   "image": "rgb/images/PennPed00046.png",
+   "box": [
+    317,
+    21,
+    419,
+    318
+   ],
+   "gt": "rgb/gt/PennPed00046_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 298,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00046_p3",
+   "image": "rgb/images/PennPed00046.png",
+   "box": [
+    420,
+    61,
+    440,
+    118
+   ],
+   "gt": "rgb/gt/PennPed00046_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 58,
+   "size": "small",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00047_p1",
+   "image": "rgb/images/PennPed00047.png",
+   "box": [
+    115,
+    56,
+    252,
+    335
+   ],
+   "gt": "rgb/gt/PennPed00047_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 280,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00047_p2",
+   "image": "rgb/images/PennPed00047.png",
+   "box": [
+    245,
+    32,
+    380,
+    319
+   ],
+   "gt": "rgb/gt/PennPed00047_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 288,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00047_p3",
+   "image": "rgb/images/PennPed00047.png",
+   "box": [
+    361,
+    41,
+    426,
+    193
+   ],
+   "gt": "rgb/gt/PennPed00047_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 153,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00048_p1",
+   "image": "rgb/images/PennPed00048.png",
+   "box": [
+    26,
+    32,
+    117,
+    325
+   ],
+   "gt": "rgb/gt/PennPed00048_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 294,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00048_p2",
+   "image": "rgb/images/PennPed00048.png",
+   "box": [
+    115,
+    34,
+    197,
+    320
+   ],
+   "gt": "rgb/gt/PennPed00048_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 287,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00048_p3",
+   "image": "rgb/images/PennPed00048.png",
+   "box": [
+    262,
+    20,
+    384,
+    368
+   ],
+   "gt": "rgb/gt/PennPed00048_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 349,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00049_p1",
+   "image": "rgb/images/PennPed00049.png",
+   "box": [
+    81,
+    47,
+    175,
+    345
+   ],
+   "gt": "rgb/gt/PennPed00049_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 299,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00049_p2",
+   "image": "rgb/images/PennPed00049.png",
+   "box": [
+    174,
+    44,
+    252,
+    336
+   ],
+   "gt": "rgb/gt/PennPed00049_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 293,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00049_p3",
+   "image": "rgb/images/PennPed00049.png",
+   "box": [
+    251,
+    80,
+    306,
+    236
+   ],
+   "gt": "rgb/gt/PennPed00049_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 157,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00049_p4",
+   "image": "rgb/images/PennPed00049.png",
+   "box": [
+    309,
+    76,
+    367,
+    239
+   ],
+   "gt": "rgb/gt/PennPed00049_mask.png",
+   "gt_label": 4,
+   "split": "test",
+   "height_px": 164,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00050_p1",
+   "image": "rgb/images/PennPed00050.png",
+   "box": [
+    90,
+    40,
+    195,
+    290
+   ],
+   "gt": "rgb/gt/PennPed00050_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 251,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00051_p1",
+   "image": "rgb/images/PennPed00051.png",
+   "box": [
+    37,
+    51,
+    202,
+    325
+   ],
+   "gt": "rgb/gt/PennPed00051_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 275,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00051_p2",
+   "image": "rgb/images/PennPed00051.png",
+   "box": [
+    313,
+    66,
+    480,
+    364
+   ],
+   "gt": "rgb/gt/PennPed00051_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 299,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00051_p3",
+   "image": "rgb/images/PennPed00051.png",
+   "box": [
+    458,
+    33,
+    586,
+    372
+   ],
+   "gt": "rgb/gt/PennPed00051_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 340,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00051_p4",
+   "image": "rgb/images/PennPed00051.png",
+   "box": [
+    553,
+    66,
+    627,
+    338
+   ],
+   "gt": "rgb/gt/PennPed00051_mask.png",
+   "gt_label": 4,
+   "split": "test",
+   "height_px": 273,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00052_p1",
+   "image": "rgb/images/PennPed00052.png",
+   "box": [
+    76,
+    136,
+    174,
+    427
+   ],
+   "gt": "rgb/gt/PennPed00052_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 292,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00052_p2",
+   "image": "rgb/images/PennPed00052.png",
+   "box": [
+    168,
+    180,
+    293,
+    490
+   ],
+   "gt": "rgb/gt/PennPed00052_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 311,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00052_p3",
+   "image": "rgb/images/PennPed00052.png",
+   "box": [
+    402,
+    156,
+    493,
+    399
+   ],
+   "gt": "rgb/gt/PennPed00052_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 244,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00052_p4",
+   "image": "rgb/images/PennPed00052.png",
+   "box": [
+    523,
+    82,
+    612,
+    392
+   ],
+   "gt": "rgb/gt/PennPed00052_mask.png",
+   "gt_label": 4,
+   "split": "test",
+   "height_px": 311,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00052_p5",
+   "image": "rgb/images/PennPed00052.png",
+   "box": [
+    278,
+    178,
+    333,
+    313
+   ],
+   "gt": "rgb/gt/PennPed00052_mask.png",
+   "gt_label": 5,
+   "split": "test",
+   "height_px": 136,
+   "size": "medium",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00053_p1",
+   "image": "rgb/images/PennPed00053.png",
+   "box": [
+    14,
+    28,
+    123,
+    324
+   ],
+   "gt": "rgb/gt/PennPed00053_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 297,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00053_p2",
+   "image": "rgb/images/PennPed00053.png",
+   "box": [
+    168,
+    26,
+    265,
+    328
+   ],
+   "gt": "rgb/gt/PennPed00053_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 303,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00054_p1",
+   "image": "rgb/images/PennPed00054.png",
+   "box": [
+    42,
+    21,
+    127,
+    316
+   ],
+   "gt": "rgb/gt/PennPed00054_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 296,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00055_p1",
+   "image": "rgb/images/PennPed00055.png",
+   "box": [
+    95,
+    50,
+    207,
+    340
+   ],
+   "gt": "rgb/gt/PennPed00055_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 291,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00055_p2",
+   "image": "rgb/images/PennPed00055.png",
+   "box": [
+    28,
+    7,
+    121,
+    282
+   ],
+   "gt": "rgb/gt/PennPed00055_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 276,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00056_p1",
+   "image": "rgb/images/PennPed00056.png",
+   "box": [
+    174,
+    105,
+    270,
+    397
+   ],
+   "gt": "rgb/gt/PennPed00056_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 293,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00056_p2",
+   "image": "rgb/images/PennPed00056.png",
+   "box": [
+    139,
+    121,
+    192,
+    383
+   ],
+   "gt": "rgb/gt/PennPed00056_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 263,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00056_p3",
+   "image": "rgb/images/PennPed00056.png",
+   "box": [
+    256,
+    97,
+    305,
+    385
+   ],
+   "gt": "rgb/gt/PennPed00056_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 289,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00057_p1",
+   "image": "rgb/images/PennPed00057.png",
+   "box": [
+    157,
+    63,
+    260,
+    351
+   ],
+   "gt": "rgb/gt/PennPed00057_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 289,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00057_p2",
+   "image": "rgb/images/PennPed00057.png",
+   "box": [
+    197,
+    17,
+    265,
+    293
+   ],
+   "gt": "rgb/gt/PennPed00057_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 277,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00058_p1",
+   "image": "rgb/images/PennPed00058.png",
+   "box": [
+    166,
+    26,
+    244,
+    315
+   ],
+   "gt": "rgb/gt/PennPed00058_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 290,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00058_p2",
+   "image": "rgb/images/PennPed00058.png",
+   "box": [
+    227,
+    30,
+    306,
+    290
+   ],
+   "gt": "rgb/gt/PennPed00058_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 261,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00058_p3",
+   "image": "rgb/images/PennPed00058.png",
+   "box": [
+    320,
+    64,
+    451,
+    350
+   ],
+   "gt": "rgb/gt/PennPed00058_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 287,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00058_p4",
+   "image": "rgb/images/PennPed00058.png",
+   "box": [
+    294,
+    21,
+    373,
+    273
+   ],
+   "gt": "rgb/gt/PennPed00058_mask.png",
+   "gt_label": 4,
+   "split": "test",
+   "height_px": 253,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00059_p1",
+   "image": "rgb/images/PennPed00059.png",
+   "box": [
+    79,
+    43,
+    176,
+    336
+   ],
+   "gt": "rgb/gt/PennPed00059_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 294,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00059_p2",
+   "image": "rgb/images/PennPed00059.png",
+   "box": [
+    380,
+    35,
+    528,
+    322
+   ],
+   "gt": "rgb/gt/PennPed00059_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 288,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00060_p1",
+   "image": "rgb/images/PennPed00060.png",
+   "box": [
+    42,
+    22,
+    141,
+    325
+   ],
+   "gt": "rgb/gt/PennPed00060_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 304,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00060_p2",
+   "image": "rgb/images/PennPed00060.png",
+   "box": [
+    188,
+    20,
+    282,
+    229
+   ],
+   "gt": "rgb/gt/PennPed00060_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 210,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00060_p3",
+   "image": "rgb/images/PennPed00060.png",
+   "box": [
+    116,
+    27,
+    190,
+    225
+   ],
+   "gt": "rgb/gt/PennPed00060_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 199,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00060_p4",
+   "image": "rgb/images/PennPed00060.png",
+   "box": [
+    272,
+    80,
+    388,
+    326
+   ],
+   "gt": "rgb/gt/PennPed00060_mask.png",
+   "gt_label": 4,
+   "split": "test",
+   "height_px": 247,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00060_p5",
+   "image": "rgb/images/PennPed00060.png",
+   "box": [
+    377,
+    30,
+    475,
+    329
+   ],
+   "gt": "rgb/gt/PennPed00060_mask.png",
+   "gt_label": 5,
+   "split": "test",
+   "height_px": 300,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00061_p1",
+   "image": "rgb/images/PennPed00061.png",
+   "box": [
+    33,
+    16,
+    142,
+    306
+   ],
+   "gt": "rgb/gt/PennPed00061_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 291,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00061_p2",
+   "image": "rgb/images/PennPed00061.png",
+   "box": [
+    249,
+    56,
+    274,
+    145
+   ],
+   "gt": "rgb/gt/PennPed00061_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 90,
+   "size": "medium",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00062_p1",
+   "image": "rgb/images/PennPed00062.png",
+   "box": [
+    85,
+    14,
+    183,
+    300
+   ],
+   "gt": "rgb/gt/PennPed00062_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 287,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00062_p2",
+   "image": "rgb/images/PennPed00062.png",
+   "box": [
+    175,
+    34,
+    287,
+    304
+   ],
+   "gt": "rgb/gt/PennPed00062_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 271,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00062_p3",
+   "image": "rgb/images/PennPed00062.png",
+   "box": [
+    1,
+    45,
+    56,
+    222
+   ],
+   "gt": "rgb/gt/PennPed00062_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 178,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00062_p4",
+   "image": "rgb/images/PennPed00062.png",
+   "box": [
+    320,
+    53,
+    372,
+    233
+   ],
+   "gt": "rgb/gt/PennPed00062_mask.png",
+   "gt_label": 4,
+   "split": "test",
+   "height_px": 181,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00063_p1",
+   "image": "rgb/images/PennPed00063.png",
+   "box": [
+    87,
+    49,
+    261,
+    338
+   ],
+   "gt": "rgb/gt/PennPed00063_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 290,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00064_p1",
+   "image": "rgb/images/PennPed00064.png",
+   "box": [
+    225,
+    28,
+    333,
+    313
+   ],
+   "gt": "rgb/gt/PennPed00064_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 286,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00065_p1",
+   "image": "rgb/images/PennPed00065.png",
+   "box": [
+    23,
+    20,
+    138,
+    303
+   ],
+   "gt": "rgb/gt/PennPed00065_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 284,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00066_p1",
+   "image": "rgb/images/PennPed00066.png",
+   "box": [
+    10,
+    75,
+    127,
+    364
+   ],
+   "gt": "rgb/gt/PennPed00066_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 290,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00066_p2",
+   "image": "rgb/images/PennPed00066.png",
+   "box": [
+    264,
+    32,
+    397,
+    311
+   ],
+   "gt": "rgb/gt/PennPed00066_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 280,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00066_p3",
+   "image": "rgb/images/PennPed00066.png",
+   "box": [
+    75,
+    29,
+    188,
+    344
+   ],
+   "gt": "rgb/gt/PennPed00066_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 316,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00067_p1",
+   "image": "rgb/images/PennPed00067.png",
+   "box": [
+    36,
+    12,
+    183,
+    297
+   ],
+   "gt": "rgb/gt/PennPed00067_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 286,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00068_p1",
+   "image": "rgb/images/PennPed00068.png",
+   "box": [
+    42,
+    88,
+    152,
+    363
+   ],
+   "gt": "rgb/gt/PennPed00068_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 276,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00068_p2",
+   "image": "rgb/images/PennPed00068.png",
+   "box": [
+    188,
+    55,
+    282,
+    348
+   ],
+   "gt": "rgb/gt/PennPed00068_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 294,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00068_p3",
+   "image": "rgb/images/PennPed00068.png",
+   "box": [
+    429,
+    36,
+    567,
+    348
+   ],
+   "gt": "rgb/gt/PennPed00068_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 313,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00068_p4",
+   "image": "rgb/images/PennPed00068.png",
+   "box": [
+    383,
+    46,
+    454,
+    222
+   ],
+   "gt": "rgb/gt/PennPed00068_mask.png",
+   "gt_label": 4,
+   "split": "test",
+   "height_px": 177,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00069_p1",
+   "image": "rgb/images/PennPed00069.png",
+   "box": [
+    58,
+    43,
+    148,
+    329
+   ],
+   "gt": "rgb/gt/PennPed00069_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 287,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00069_p2",
+   "image": "rgb/images/PennPed00069.png",
+   "box": [
+    168,
+    39,
+    268,
+    309
+   ],
+   "gt": "rgb/gt/PennPed00069_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 271,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00070_p1",
+   "image": "rgb/images/PennPed00070.png",
+   "box": [
+    14,
+    23,
+    121,
+    340
+   ],
+   "gt": "rgb/gt/PennPed00070_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 318,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00070_p2",
+   "image": "rgb/images/PennPed00070.png",
+   "box": [
+    184,
+    13,
+    305,
+    311
+   ],
+   "gt": "rgb/gt/PennPed00070_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 299,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00071_p1",
+   "image": "rgb/images/PennPed00071.png",
+   "box": [
+    48,
+    18,
+    170,
+    360
+   ],
+   "gt": "rgb/gt/PennPed00071_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 343,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00071_p2",
+   "image": "rgb/images/PennPed00071.png",
+   "box": [
+    291,
+    43,
+    385,
+    304
+   ],
+   "gt": "rgb/gt/PennPed00071_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 262,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00071_p3",
+   "image": "rgb/images/PennPed00071.png",
+   "box": [
+    475,
+    24,
+    566,
+    301
+   ],
+   "gt": "rgb/gt/PennPed00071_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 278,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00071_p4",
+   "image": "rgb/images/PennPed00071.png",
+   "box": [
+    599,
+    12,
+    715,
+    305
+   ],
+   "gt": "rgb/gt/PennPed00071_mask.png",
+   "gt_label": 4,
+   "split": "test",
+   "height_px": 294,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00071_p5",
+   "image": "rgb/images/PennPed00071.png",
+   "box": [
+    566,
+    52,
+    611,
+    179
+   ],
+   "gt": "rgb/gt/PennPed00071_mask.png",
+   "gt_label": 5,
+   "split": "test",
+   "height_px": 128,
+   "size": "medium",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00071_p6",
+   "image": "rgb/images/PennPed00071.png",
+   "box": [
+    708,
+    52,
+    743,
+    173
+   ],
+   "gt": "rgb/gt/PennPed00071_mask.png",
+   "gt_label": 6,
+   "split": "test",
+   "height_px": 122,
+   "size": "medium",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00072_p1",
+   "image": "rgb/images/PennPed00072.png",
+   "box": [
+    133,
+    24,
+    253,
+    336
+   ],
+   "gt": "rgb/gt/PennPed00072_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 313,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00072_p2",
+   "image": "rgb/images/PennPed00072.png",
+   "box": [
+    279,
+    51,
+    430,
+    329
+   ],
+   "gt": "rgb/gt/PennPed00072_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 279,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00073_p1",
+   "image": "rgb/images/PennPed00073.png",
+   "box": [
+    97,
+    37,
+    190,
+    325
+   ],
+   "gt": "rgb/gt/PennPed00073_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 289,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00073_p2",
+   "image": "rgb/images/PennPed00073.png",
+   "box": [
+    181,
+    45,
+    276,
+    339
+   ],
+   "gt": "rgb/gt/PennPed00073_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 295,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00073_p3",
+   "image": "rgb/images/PennPed00073.png",
+   "box": [
+    315,
+    50,
+    412,
+    330
+   ],
+   "gt": "rgb/gt/PennPed00073_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 281,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00074_p1",
+   "image": "rgb/images/PennPed00074.png",
+   "box": [
+    258,
+    30,
+    421,
+    316
+   ],
+   "gt": "rgb/gt/PennPed00074_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 287,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00074_p2",
+   "image": "rgb/images/PennPed00074.png",
+   "box": [
+    197,
+    22,
+    282,
+    302
+   ],
+   "gt": "rgb/gt/PennPed00074_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 281,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00074_p3",
+   "image": "rgb/images/PennPed00074.png",
+   "box": [
+    116,
+    47,
+    222,
+    294
+   ],
+   "gt": "rgb/gt/PennPed00074_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 248,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00075_p1",
+   "image": "rgb/images/PennPed00075.png",
+   "box": [
+    193,
+    22,
+    334,
+    307
+   ],
+   "gt": "rgb/gt/PennPed00075_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 286,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00076_p1",
+   "image": "rgb/images/PennPed00076.png",
+   "box": [
+    186,
+    28,
+    319,
+    318
+   ],
+   "gt": "rgb/gt/PennPed00076_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 291,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00077_p1",
+   "image": "rgb/images/PennPed00077.png",
+   "box": [
+    64,
+    26,
+    180,
+    316
+   ],
+   "gt": "rgb/gt/PennPed00077_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 291,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00078_p1",
+   "image": "rgb/images/PennPed00078.png",
+   "box": [
+    215,
+    58,
+    319,
+    354
+   ],
+   "gt": "rgb/gt/PennPed00078_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 297,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00079_p1",
+   "image": "rgb/images/PennPed00079.png",
+   "box": [
+    205,
+    24,
+    323,
+    319
+   ],
+   "gt": "rgb/gt/PennPed00079_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 296,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00080_p1",
+   "image": "rgb/images/PennPed00080.png",
+   "box": [
+    71,
+    46,
+    174,
+    338
+   ],
+   "gt": "rgb/gt/PennPed00080_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 293,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00080_p2",
+   "image": "rgb/images/PennPed00080.png",
+   "box": [
+    197,
+    42,
+    313,
+    338
+   ],
+   "gt": "rgb/gt/PennPed00080_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 297,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00080_p3",
+   "image": "rgb/images/PennPed00080.png",
+   "box": [
+    319,
+    43,
+    421,
+    331
+   ],
+   "gt": "rgb/gt/PennPed00080_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 289,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00081_p1",
+   "image": "rgb/images/PennPed00081.png",
+   "box": [
+    147,
+    84,
+    239,
+    365
+   ],
+   "gt": "rgb/gt/PennPed00081_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 282,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00081_p2",
+   "image": "rgb/images/PennPed00081.png",
+   "box": [
+    232,
+    53,
+    336,
+    359
+   ],
+   "gt": "rgb/gt/PennPed00081_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 307,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00081_p3",
+   "image": "rgb/images/PennPed00081.png",
+   "box": [
+    329,
+    74,
+    454,
+    365
+   ],
+   "gt": "rgb/gt/PennPed00081_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 292,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00082_p1",
+   "image": "rgb/images/PennPed00082.png",
+   "box": [
+    79,
+    21,
+    228,
+    311
+   ],
+   "gt": "rgb/gt/PennPed00082_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 291,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00083_p1",
+   "image": "rgb/images/PennPed00083.png",
+   "box": [
+    107,
+    31,
+    248,
+    326
+   ],
+   "gt": "rgb/gt/PennPed00083_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 296,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00083_p2",
+   "image": "rgb/images/PennPed00083.png",
+   "box": [
+    37,
+    21,
+    123,
+    298
+   ],
+   "gt": "rgb/gt/PennPed00083_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 278,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00084_p1",
+   "image": "rgb/images/PennPed00084.png",
+   "box": [
+    141,
+    45,
+    309,
+    341
+   ],
+   "gt": "rgb/gt/PennPed00084_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 297,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00084_p2",
+   "image": "rgb/images/PennPed00084.png",
+   "box": [
+    273,
+    20,
+    361,
+    333
+   ],
+   "gt": "rgb/gt/PennPed00084_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 314,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00084_p3",
+   "image": "rgb/images/PennPed00084.png",
+   "box": [
+    160,
+    94,
+    207,
+    257
+   ],
+   "gt": "rgb/gt/PennPed00084_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 164,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00085_p1",
+   "image": "rgb/images/PennPed00085.png",
+   "box": [
+    88,
+    26,
+    199,
+    301
+   ],
+   "gt": "rgb/gt/PennPed00085_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 276,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00085_p2",
+   "image": "rgb/images/PennPed00085.png",
+   "box": [
+    244,
+    37,
+    367,
+    328
+   ],
+   "gt": "rgb/gt/PennPed00085_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 292,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00086_p1",
+   "image": "rgb/images/PennPed00086.png",
+   "box": [
+    7,
+    32,
+    108,
+    252
+   ],
+   "gt": "rgb/gt/PennPed00086_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 221,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00086_p2",
+   "image": "rgb/images/PennPed00086.png",
+   "box": [
+    207,
+    48,
+    305,
+    317
+   ],
+   "gt": "rgb/gt/PennPed00086_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 270,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00086_p3",
+   "image": "rgb/images/PennPed00086.png",
+   "box": [
+    344,
+    31,
+    456,
+    324
+   ],
+   "gt": "rgb/gt/PennPed00086_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 294,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00086_p4",
+   "image": "rgb/images/PennPed00086.png",
+   "box": [
+    72,
+    162,
+    179,
+    352
+   ],
+   "gt": "rgb/gt/PennPed00086_mask.png",
+   "gt_label": 4,
+   "split": "test",
+   "height_px": 191,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00086_p5",
+   "image": "rgb/images/PennPed00086.png",
+   "box": [
+    112,
+    64,
+    163,
+    196
+   ],
+   "gt": "rgb/gt/PennPed00086_mask.png",
+   "gt_label": 5,
+   "split": "test",
+   "height_px": 133,
+   "size": "medium",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00087_p1",
+   "image": "rgb/images/PennPed00087.png",
+   "box": [
+    22,
+    15,
+    147,
+    321
+   ],
+   "gt": "rgb/gt/PennPed00087_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 307,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00088_p1",
+   "image": "rgb/images/PennPed00088.png",
+   "box": [
+    72,
+    17,
+    214,
+    311
+   ],
+   "gt": "rgb/gt/PennPed00088_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 295,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00089_p1",
+   "image": "rgb/images/PennPed00089.png",
+   "box": [
+    84,
+    24,
+    164,
+    293
+   ],
+   "gt": "rgb/gt/PennPed00089_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 270,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00089_p2",
+   "image": "rgb/images/PennPed00089.png",
+   "box": [
+    139,
+    5,
+    296,
+    308
+   ],
+   "gt": "rgb/gt/PennPed00089_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 304,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00090_p1",
+   "image": "rgb/images/PennPed00090.png",
+   "box": [
+    79,
+    22,
+    211,
+    357
+   ],
+   "gt": "rgb/gt/PennPed00090_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 336,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00090_p2",
+   "image": "rgb/images/PennPed00090.png",
+   "box": [
+    42,
+    38,
+    121,
+    345
+   ],
+   "gt": "rgb/gt/PennPed00090_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 308,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00090_p3",
+   "image": "rgb/images/PennPed00090.png",
+   "box": [
+    205,
+    37,
+    365,
+    325
+   ],
+   "gt": "rgb/gt/PennPed00090_mask.png",
+   "gt_label": 3,
+   "split": "test",
+   "height_px": 289,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00091_p1",
+   "image": "rgb/images/PennPed00091.png",
+   "box": [
+    211,
+    25,
+    335,
+    320
+   ],
+   "gt": "rgb/gt/PennPed00091_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 296,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00092_p1",
+   "image": "rgb/images/PennPed00092.png",
+   "box": [
+    105,
+    75,
+    310,
+    433
+   ],
+   "gt": "rgb/gt/PennPed00092_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 359,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00092_p2",
+   "image": "rgb/images/PennPed00092.png",
+   "box": [
+    287,
+    93,
+    463,
+    389
+   ],
+   "gt": "rgb/gt/PennPed00092_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 297,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00093_p1",
+   "image": "rgb/images/PennPed00093.png",
+   "box": [
+    50,
+    5,
+    221,
+    301
+   ],
+   "gt": "rgb/gt/PennPed00093_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 297,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00094_p1",
+   "image": "rgb/images/PennPed00094.png",
+   "box": [
+    121,
+    26,
+    255,
+    321
+   ],
+   "gt": "rgb/gt/PennPed00094_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 296,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00095_p1",
+   "image": "rgb/images/PennPed00095.png",
+   "box": [
+    192,
+    49,
+    299,
+    336
+   ],
+   "gt": "rgb/gt/PennPed00095_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 288,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00095_p2",
+   "image": "rgb/images/PennPed00095.png",
+   "box": [
+    319,
+    54,
+    431,
+    334
+   ],
+   "gt": "rgb/gt/PennPed00095_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 281,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00096_p1",
+   "image": "rgb/images/PennPed00096.png",
+   "box": [
+    5,
+    37,
+    102,
+    323
+   ],
+   "gt": "rgb/gt/PennPed00096_mask.png",
+   "gt_label": 1,
+   "split": "test",
+   "height_px": 287,
+   "size": "large",
+   "source": "Penn-Fudan"
+  },
+  {
+   "id": "PennPed00096_p2",
+   "image": "rgb/images/PennPed00096.png",
+   "box": [
+    100,
+    25,
+    205,
+    322
+   ],
+   "gt": "rgb/gt/PennPed00096_mask.png",
+   "gt_label": 2,
+   "split": "test",
+   "height_px": 298,
+   "size": "large",
+   "source": "Penn-Fudan"
+  }
+ ],
+ "thermal": [
+  {
+   "id": "train_IMG_0094_p1",
+   "image": "thermal/images/train_IMG_0094.jpg",
+   "box": [
+    255,
+    206,
+    282,
+    247
+   ],
+   "split": "dev",
+   "height_px": 42,
+   "size": "small",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0094_p2",
+   "image": "thermal/images/train_IMG_0094.jpg",
+   "box": [
+    237,
+    209,
+    258,
+    249
+   ],
+   "split": "dev",
+   "height_px": 41,
+   "size": "small",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0112_p1",
+   "image": "thermal/images/train_IMG_0112.jpg",
+   "box": [
+    287,
+    245,
+    306,
+    272
+   ],
+   "split": "dev",
+   "height_px": 28,
+   "size": "small",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0109_p1",
+   "image": "thermal/images/train_IMG_0109.jpg",
+   "box": [
+    14,
+    40,
+    374,
+    414
+   ],
+   "split": "dev",
+   "height_px": 375,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0064_p1",
+   "image": "thermal/images/train_IMG_0064.jpg",
+   "box": [
+    95,
+    8,
+    231,
+    410
+   ],
+   "split": "dev",
+   "height_px": 403,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0010_3_p1",
+   "image": "thermal/images/train_IMG_0010_3.jpg",
+   "box": [
+    250,
+    1,
+    343,
+    153
+   ],
+   "split": "dev",
+   "height_px": 153,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0105_p1",
+   "image": "thermal/images/train_IMG_0105.jpg",
+   "box": [
+    165,
+    22,
+    231,
+    318
+   ],
+   "split": "dev",
+   "height_px": 297,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0096_p1",
+   "image": "thermal/images/train_IMG_0096.jpg",
+   "box": [
+    323,
+    208,
+    350,
+    247
+   ],
+   "split": "dev",
+   "height_px": 40,
+   "size": "small",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0096_p2",
+   "image": "thermal/images/train_IMG_0096.jpg",
+   "box": [
+    304,
+    209,
+    326,
+    248
+   ],
+   "split": "dev",
+   "height_px": 40,
+   "size": "small",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0012_3_p1",
+   "image": "thermal/images/train_IMG_0012_3.jpg",
+   "box": [
+    236,
+    8,
+    415,
+    410
+   ],
+   "split": "dev",
+   "height_px": 403,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0018_2_p1",
+   "image": "thermal/images/train_IMG_0018_2.jpg",
+   "box": [
+    277,
+    106,
+    310,
+    218
+   ],
+   "split": "dev",
+   "height_px": 113,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0018_2_p2",
+   "image": "thermal/images/train_IMG_0018_2.jpg",
+   "box": [
+    234,
+    112,
+    271,
+    223
+   ],
+   "split": "dev",
+   "height_px": 112,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0020_2_p1",
+   "image": "thermal/images/train_IMG_0020_2.jpg",
+   "box": [
+    174,
+    136,
+    207,
+    226
+   ],
+   "split": "dev",
+   "height_px": 91,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0020_2_p2",
+   "image": "thermal/images/train_IMG_0020_2.jpg",
+   "box": [
+    138,
+    139,
+    174,
+    227
+   ],
+   "split": "dev",
+   "height_px": 89,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0101_p1",
+   "image": "thermal/images/train_IMG_0101.jpg",
+   "box": [
+    72,
+    68,
+    164,
+    292
+   ],
+   "split": "dev",
+   "height_px": 225,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0046_2_p1",
+   "image": "thermal/images/train_IMG_0046_2.jpg",
+   "box": [
+    237,
+    80,
+    279,
+    189
+   ],
+   "split": "dev",
+   "height_px": 110,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0046_2_p2",
+   "image": "thermal/images/train_IMG_0046_2.jpg",
+   "box": [
+    288,
+    93,
+    333,
+    197
+   ],
+   "split": "dev",
+   "height_px": 105,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0046_2_p3",
+   "image": "thermal/images/train_IMG_0046_2.jpg",
+   "box": [
+    190,
+    82,
+    244,
+    193
+   ],
+   "split": "dev",
+   "height_px": 112,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0045_2_p1",
+   "image": "thermal/images/train_IMG_0045_2.jpg",
+   "box": [
+    266,
+    123,
+    316,
+    228
+   ],
+   "split": "dev",
+   "height_px": 106,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0045_2_p2",
+   "image": "thermal/images/train_IMG_0045_2.jpg",
+   "box": [
+    212,
+    120,
+    257,
+    228
+   ],
+   "split": "dev",
+   "height_px": 109,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0045_2_p3",
+   "image": "thermal/images/train_IMG_0045_2.jpg",
+   "box": [
+    166,
+    114,
+    217,
+    233
+   ],
+   "split": "dev",
+   "height_px": 120,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0038_p1",
+   "image": "thermal/images/train_IMG_0038.jpg",
+   "box": [
+    318,
+    124,
+    335,
+    180
+   ],
+   "split": "dev",
+   "height_px": 57,
+   "size": "small",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0029_2_p1",
+   "image": "thermal/images/train_IMG_0029_2.jpg",
+   "box": [
+    298,
+    171,
+    344,
+    253
+   ],
+   "split": "dev",
+   "height_px": 83,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0025_2_p1",
+   "image": "thermal/images/train_IMG_0025_2.jpg",
+   "box": [
+    262,
+    200,
+    280,
+    239
+   ],
+   "split": "dev",
+   "height_px": 40,
+   "size": "small",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0025_2_p2",
+   "image": "thermal/images/train_IMG_0025_2.jpg",
+   "box": [
+    246,
+    206,
+    265,
+    237
+   ],
+   "split": "dev",
+   "height_px": 32,
+   "size": "small",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0071_p1",
+   "image": "thermal/images/train_IMG_0071.jpg",
+   "box": [
+    308,
+    22,
+    414,
+    314
+   ],
+   "split": "dev",
+   "height_px": 293,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0053_2_p1",
+   "image": "thermal/images/train_IMG_0053_2.jpg",
+   "box": [
+    310,
+    94,
+    337,
+    135
+   ],
+   "split": "dev",
+   "height_px": 42,
+   "size": "small",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0057_p1",
+   "image": "thermal/images/train_IMG_0057.jpg",
+   "box": [
+    32,
+    1,
+    172,
+    391
+   ],
+   "split": "dev",
+   "height_px": 391,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0017_3_p1",
+   "image": "thermal/images/train_IMG_0017_3.jpg",
+   "box": [
+    50,
+    26,
+    241,
+    414
+   ],
+   "split": "dev",
+   "height_px": 389,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0061_p1",
+   "image": "thermal/images/train_IMG_0061.jpg",
+   "box": [
+    38,
+    12,
+    261,
+    415
+   ],
+   "split": "dev",
+   "height_px": 404,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0023_2_p1",
+   "image": "thermal/images/train_IMG_0023_2.jpg",
+   "box": [
+    247,
+    59,
+    267,
+    140
+   ],
+   "split": "dev",
+   "height_px": 82,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0023_2_p2",
+   "image": "thermal/images/train_IMG_0023_2.jpg",
+   "box": [
+    221,
+    66,
+    247,
+    148
+   ],
+   "split": "dev",
+   "height_px": 83,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0005_3_p1",
+   "image": "thermal/images/train_IMG_0005_3.jpg",
+   "box": [
+    278,
+    166,
+    310,
+    224
+   ],
+   "split": "dev",
+   "height_px": 59,
+   "size": "small",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0005_3_p2",
+   "image": "thermal/images/train_IMG_0005_3.jpg",
+   "box": [
+    235,
+    160,
+    280,
+    229
+   ],
+   "split": "dev",
+   "height_px": 70,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0003_5_p1",
+   "image": "thermal/images/train_IMG_0003_5.jpg",
+   "box": [
+    213,
+    3,
+    292,
+    300
+   ],
+   "split": "dev",
+   "height_px": 298,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0010_2_p1",
+   "image": "thermal/images/train_IMG_0010_2.jpg",
+   "box": [
+    353,
+    200,
+    381,
+    281
+   ],
+   "split": "dev",
+   "height_px": 82,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0032_2_p1",
+   "image": "thermal/images/train_IMG_0032_2.jpg",
+   "box": [
+    352,
+    184,
+    378,
+    255
+   ],
+   "split": "dev",
+   "height_px": 72,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0002_3_p1",
+   "image": "thermal/images/train_IMG_0002_3.jpg",
+   "box": [
+    142,
+    89,
+    191,
+    168
+   ],
+   "split": "dev",
+   "height_px": 80,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0103_p1",
+   "image": "thermal/images/train_IMG_0103.jpg",
+   "box": [
+    97,
+    9,
+    167,
+    304
+   ],
+   "split": "dev",
+   "height_px": 296,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0027_2_p1",
+   "image": "thermal/images/train_IMG_0027_2.jpg",
+   "box": [
+    291,
+    191,
+    343,
+    278
+   ],
+   "split": "dev",
+   "height_px": 88,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0021_2_p1",
+   "image": "thermal/images/train_IMG_0021_2.jpg",
+   "box": [
+    310,
+    87,
+    335,
+    176
+   ],
+   "split": "dev",
+   "height_px": 90,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0021_2_p2",
+   "image": "thermal/images/train_IMG_0021_2.jpg",
+   "box": [
+    280,
+    92,
+    310,
+    182
+   ],
+   "split": "dev",
+   "height_px": 91,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0074_p1",
+   "image": "thermal/images/train_IMG_0074.jpg",
+   "box": [
+    210,
+    12,
+    282,
+    284
+   ],
+   "split": "dev",
+   "height_px": 273,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0072_p1",
+   "image": "thermal/images/train_IMG_0072.jpg",
+   "box": [
+    273,
+    6,
+    367,
+    314
+   ],
+   "split": "dev",
+   "height_px": 309,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0015_3_p1",
+   "image": "thermal/images/train_IMG_0015_3.jpg",
+   "box": [
+    284,
+    0,
+    415,
+    184
+   ],
+   "split": "dev",
+   "height_px": 185,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0049_2_p1",
+   "image": "thermal/images/train_IMG_0049_2.jpg",
+   "box": [
+    266,
+    111,
+    307,
+    178
+   ],
+   "split": "dev",
+   "height_px": 68,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0067_p1",
+   "image": "thermal/images/train_IMG_0067.jpg",
+   "box": [
+    96,
+    2,
+    232,
+    410
+   ],
+   "split": "dev",
+   "height_px": 409,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0068_p1",
+   "image": "thermal/images/train_IMG_0068.jpg",
+   "box": [
+    306,
+    78,
+    382,
+    303
+   ],
+   "split": "dev",
+   "height_px": 226,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0028_2_p1",
+   "image": "thermal/images/train_IMG_0028_2.jpg",
+   "box": [
+    295,
+    193,
+    344,
+    273
+   ],
+   "split": "dev",
+   "height_px": 81,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0062_p1",
+   "image": "thermal/images/train_IMG_0062.jpg",
+   "box": [
+    123,
+    31,
+    262,
+    410
+   ],
+   "split": "dev",
+   "height_px": 380,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0017_2_p1",
+   "image": "thermal/images/train_IMG_0017_2.jpg",
+   "box": [
+    278,
+    108,
+    314,
+    213
+   ],
+   "split": "dev",
+   "height_px": 106,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0017_2_p2",
+   "image": "thermal/images/train_IMG_0017_2.jpg",
+   "box": [
+    236,
+    114,
+    274,
+    226
+   ],
+   "split": "dev",
+   "height_px": 113,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0035_2_p1",
+   "image": "thermal/images/train_IMG_0035_2.jpg",
+   "box": [
+    143,
+    199,
+    163,
+    263
+   ],
+   "split": "dev",
+   "height_px": 65,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0001_2_p1",
+   "image": "thermal/images/train_IMG_0001_2.jpg",
+   "box": [
+    241,
+    295,
+    278,
+    370
+   ],
+   "split": "dev",
+   "height_px": 76,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0001_2_p2",
+   "image": "thermal/images/train_IMG_0001_2.jpg",
+   "box": [
+    225,
+    244,
+    266,
+    356
+   ],
+   "split": "dev",
+   "height_px": 113,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0001_2_p3",
+   "image": "thermal/images/train_IMG_0001_2.jpg",
+   "box": [
+    358,
+    267,
+    386,
+    360
+   ],
+   "split": "dev",
+   "height_px": 94,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0110_p1",
+   "image": "thermal/images/train_IMG_0110.jpg",
+   "box": [
+    319,
+    237,
+    347,
+    270
+   ],
+   "split": "dev",
+   "height_px": 34,
+   "size": "small",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0110_p2",
+   "image": "thermal/images/train_IMG_0110.jpg",
+   "box": [
+    291,
+    241,
+    316,
+    271
+   ],
+   "split": "dev",
+   "height_px": 31,
+   "size": "small",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0065_p1",
+   "image": "thermal/images/train_IMG_0065.jpg",
+   "box": [
+    88,
+    0,
+    219,
+    410
+   ],
+   "split": "dev",
+   "height_px": 411,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0004_4_p1",
+   "image": "thermal/images/train_IMG_0004_4.jpg",
+   "box": [
+    293,
+    159,
+    330,
+    218
+   ],
+   "split": "dev",
+   "height_px": 60,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0004_4_p2",
+   "image": "thermal/images/train_IMG_0004_4.jpg",
+   "box": [
+    252,
+    155,
+    296,
+    224
+   ],
+   "split": "dev",
+   "height_px": 70,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0009_2_p1",
+   "image": "thermal/images/train_IMG_0009_2.jpg",
+   "box": [
+    332,
+    190,
+    366,
+    280
+   ],
+   "split": "dev",
+   "height_px": 91,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0058_p1",
+   "image": "thermal/images/train_IMG_0058.jpg",
+   "box": [
+    254,
+    17,
+    398,
+    411
+   ],
+   "split": "dev",
+   "height_px": 395,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0104_p1",
+   "image": "thermal/images/train_IMG_0104.jpg",
+   "box": [
+    162,
+    6,
+    225,
+    298
+   ],
+   "split": "dev",
+   "height_px": 293,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0051_2_p1",
+   "image": "thermal/images/train_IMG_0051_2.jpg",
+   "box": [
+    283,
+    125,
+    321,
+    190
+   ],
+   "split": "dev",
+   "height_px": 66,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0108_p1",
+   "image": "thermal/images/train_IMG_0108.jpg",
+   "box": [
+    16,
+    92,
+    382,
+    413
+   ],
+   "split": "dev",
+   "height_px": 322,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0024_3_p1",
+   "image": "thermal/images/train_IMG_0024_3.jpg",
+   "box": [
+    96,
+    58,
+    412,
+    414
+   ],
+   "split": "dev",
+   "height_px": 357,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0007_5_p1",
+   "image": "thermal/images/train_IMG_0007_5.jpg",
+   "box": [
+    41,
+    1,
+    178,
+    380
+   ],
+   "split": "dev",
+   "height_px": 380,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0016_3_p1",
+   "image": "thermal/images/train_IMG_0016_3.jpg",
+   "box": [
+    65,
+    14,
+    265,
+    415
+   ],
+   "split": "dev",
+   "height_px": 402,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0019_2_p1",
+   "image": "thermal/images/train_IMG_0019_2.jpg",
+   "box": [
+    66,
+    96,
+    100,
+    191
+   ],
+   "split": "dev",
+   "height_px": 96,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0019_2_p2",
+   "image": "thermal/images/train_IMG_0019_2.jpg",
+   "box": [
+    26,
+    104,
+    66,
+    200
+   ],
+   "split": "dev",
+   "height_px": 97,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0006_4_p1",
+   "image": "thermal/images/train_IMG_0006_4.jpg",
+   "box": [
+    282,
+    166,
+    315,
+    222
+   ],
+   "split": "dev",
+   "height_px": 57,
+   "size": "small",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0006_4_p2",
+   "image": "thermal/images/train_IMG_0006_4.jpg",
+   "box": [
+    238,
+    157,
+    286,
+    224
+   ],
+   "split": "dev",
+   "height_px": 68,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0008_4_p1",
+   "image": "thermal/images/train_IMG_0008_4.jpg",
+   "box": [
+    225,
+    1,
+    370,
+    336
+   ],
+   "split": "dev",
+   "height_px": 336,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0107_p1",
+   "image": "thermal/images/train_IMG_0107.jpg",
+   "box": [
+    5,
+    86,
+    271,
+    415
+   ],
+   "split": "dev",
+   "height_px": 330,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0070_p1",
+   "image": "thermal/images/train_IMG_0070.jpg",
+   "box": [
+    322,
+    64,
+    399,
+    310
+   ],
+   "split": "dev",
+   "height_px": 247,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0077_p1",
+   "image": "thermal/images/train_IMG_0077.jpg",
+   "box": [
+    186,
+    1,
+    246,
+    265
+   ],
+   "split": "dev",
+   "height_px": 265,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0011_2_p1",
+   "image": "thermal/images/train_IMG_0011_2.jpg",
+   "box": [
+    197,
+    152,
+    239,
+    302
+   ],
+   "split": "dev",
+   "height_px": 151,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0011_2_p2",
+   "image": "thermal/images/train_IMG_0011_2.jpg",
+   "box": [
+    138,
+    154,
+    189,
+    296
+   ],
+   "split": "dev",
+   "height_px": 143,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0004_5_p1",
+   "image": "thermal/images/train_IMG_0004_5.jpg",
+   "box": [
+    210,
+    9,
+    287,
+    283
+   ],
+   "split": "dev",
+   "height_px": 275,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0073_p1",
+   "image": "thermal/images/train_IMG_0073.jpg",
+   "box": [
+    254,
+    13,
+    336,
+    301
+   ],
+   "split": "dev",
+   "height_px": 289,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0011_3_p1",
+   "image": "thermal/images/train_IMG_0011_3.jpg",
+   "box": [
+    302,
+    0,
+    415,
+    308
+   ],
+   "split": "dev",
+   "height_px": 309,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0102_p1",
+   "image": "thermal/images/train_IMG_0102.jpg",
+   "box": [
+    94,
+    30,
+    162,
+    326
+   ],
+   "split": "dev",
+   "height_px": 297,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0014_2_p1",
+   "image": "thermal/images/train_IMG_0014_2.jpg",
+   "box": [
+    291,
+    139,
+    325,
+    254
+   ],
+   "split": "dev",
+   "height_px": 116,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0014_2_p2",
+   "image": "thermal/images/train_IMG_0014_2.jpg",
+   "box": [
+    250,
+    132,
+    290,
+    267
+   ],
+   "split": "dev",
+   "height_px": 136,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0018_3_p1",
+   "image": "thermal/images/train_IMG_0018_3.jpg",
+   "box": [
+    71,
+    36,
+    157,
+    412
+   ],
+   "split": "dev",
+   "height_px": 377,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0007_3_p1",
+   "image": "thermal/images/train_IMG_0007_3.jpg",
+   "box": [
+    324,
+    195,
+    362,
+    311
+   ],
+   "split": "dev",
+   "height_px": 117,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0013_2_p1",
+   "image": "thermal/images/train_IMG_0013_2.jpg",
+   "box": [
+    230,
+    144,
+    272,
+    275
+   ],
+   "split": "dev",
+   "height_px": 132,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0013_2_p2",
+   "image": "thermal/images/train_IMG_0013_2.jpg",
+   "box": [
+    194,
+    156,
+    232,
+    253
+   ],
+   "split": "dev",
+   "height_px": 98,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0009_3_p1",
+   "image": "thermal/images/train_IMG_0009_3.jpg",
+   "box": [
+    265,
+    1,
+    397,
+    309
+   ],
+   "split": "dev",
+   "height_px": 309,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0063_p1",
+   "image": "thermal/images/train_IMG_0063.jpg",
+   "box": [
+    140,
+    2,
+    280,
+    412
+   ],
+   "split": "dev",
+   "height_px": 411,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0034_2_p1",
+   "image": "thermal/images/train_IMG_0034_2.jpg",
+   "box": [
+    295,
+    191,
+    316,
+    257
+   ],
+   "split": "dev",
+   "height_px": 67,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0003_4_p1",
+   "image": "thermal/images/train_IMG_0003_4.jpg",
+   "box": [
+    270,
+    182,
+    307,
+    242
+   ],
+   "split": "dev",
+   "height_px": 61,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0003_4_p2",
+   "image": "thermal/images/train_IMG_0003_4.jpg",
+   "box": [
+    220,
+    178,
+    273,
+    247
+   ],
+   "split": "dev",
+   "height_px": 70,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0069_p1",
+   "image": "thermal/images/train_IMG_0069.jpg",
+   "box": [
+    324,
+    88,
+    392,
+    304
+   ],
+   "split": "dev",
+   "height_px": 217,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0095_p1",
+   "image": "thermal/images/train_IMG_0095.jpg",
+   "box": [
+    278,
+    209,
+    304,
+    250
+   ],
+   "split": "dev",
+   "height_px": 42,
+   "size": "small",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "train_IMG_0095_p2",
+   "image": "thermal/images/train_IMG_0095.jpg",
+   "box": [
+    262,
+    212,
+    282,
+    250
+   ],
+   "split": "dev",
+   "height_px": 39,
+   "size": "small",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "valid_IMG_0066_p1",
+   "image": "thermal/images/valid_IMG_0066.jpg",
+   "box": [
+    101,
+    2,
+    235,
+    412
+   ],
+   "split": "test",
+   "height_px": 411,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "valid_IMG_0092_p1",
+   "image": "thermal/images/valid_IMG_0092.jpg",
+   "box": [
+    196,
+    204,
+    226,
+    251
+   ],
+   "split": "test",
+   "height_px": 48,
+   "size": "small",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "valid_IMG_0092_p2",
+   "image": "thermal/images/valid_IMG_0092.jpg",
+   "box": [
+    179,
+    206,
+    199,
+    252
+   ],
+   "split": "test",
+   "height_px": 47,
+   "size": "small",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "valid_IMG_0047_2_p1",
+   "image": "thermal/images/valid_IMG_0047_2.jpg",
+   "box": [
+    169,
+    197,
+    192,
+    235
+   ],
+   "split": "test",
+   "height_px": 39,
+   "size": "small",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "valid_IMG_0047_2_p2",
+   "image": "thermal/images/valid_IMG_0047_2.jpg",
+   "box": [
+    195,
+    198,
+    218,
+    238
+   ],
+   "split": "test",
+   "height_px": 41,
+   "size": "small",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "valid_IMG_0047_2_p3",
+   "image": "thermal/images/valid_IMG_0047_2.jpg",
+   "box": [
+    148,
+    196,
+    173,
+    242
+   ],
+   "split": "test",
+   "height_px": 47,
+   "size": "small",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "valid_IMG_0075_p1",
+   "image": "thermal/images/valid_IMG_0075.jpg",
+   "box": [
+    212,
+    15,
+    276,
+    289
+   ],
+   "split": "test",
+   "height_px": 275,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "valid_IMG_0026_2_p1",
+   "image": "thermal/images/valid_IMG_0026_2.jpg",
+   "box": [
+    296,
+    166,
+    352,
+    260
+   ],
+   "split": "test",
+   "height_px": 95,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "valid_IMG_0008_2_p1",
+   "image": "thermal/images/valid_IMG_0008_2.jpg",
+   "box": [
+    342,
+    188,
+    376,
+    288
+   ],
+   "split": "test",
+   "height_px": 101,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "valid_IMG_0014_3_p1",
+   "image": "thermal/images/valid_IMG_0014_3.jpg",
+   "box": [
+    201,
+    1,
+    377,
+    256
+   ],
+   "split": "test",
+   "height_px": 256,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "valid_IMG_0050_p1",
+   "image": "thermal/images/valid_IMG_0050.jpg",
+   "box": [
+    272,
+    131,
+    310,
+    194
+   ],
+   "split": "test",
+   "height_px": 64,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "valid_IMG_0016_2_p1",
+   "image": "thermal/images/valid_IMG_0016_2.jpg",
+   "box": [
+    273,
+    108,
+    312,
+    230
+   ],
+   "split": "test",
+   "height_px": 123,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "valid_IMG_0016_2_p2",
+   "image": "thermal/images/valid_IMG_0016_2.jpg",
+   "box": [
+    232,
+    123,
+    274,
+    227
+   ],
+   "split": "test",
+   "height_px": 105,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "valid_IMG_0036_2_p1",
+   "image": "thermal/images/valid_IMG_0036_2.jpg",
+   "box": [
+    242,
+    102,
+    260,
+    162
+   ],
+   "split": "test",
+   "height_px": 61,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "valid_IMG_0099_p1",
+   "image": "thermal/images/valid_IMG_0099.jpg",
+   "box": [
+    62,
+    103,
+    162,
+    323
+   ],
+   "split": "test",
+   "height_px": 221,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "valid_IMG_0044_2_p1",
+   "image": "thermal/images/valid_IMG_0044_2.jpg",
+   "box": [
+    258,
+    130,
+    312,
+    245
+   ],
+   "split": "test",
+   "height_px": 116,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "valid_IMG_0044_2_p2",
+   "image": "thermal/images/valid_IMG_0044_2.jpg",
+   "box": [
+    207,
+    125,
+    255,
+    242
+   ],
+   "split": "test",
+   "height_px": 118,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "valid_IMG_0044_2_p3",
+   "image": "thermal/images/valid_IMG_0044_2.jpg",
+   "box": [
+    155,
+    122,
+    210,
+    250
+   ],
+   "split": "test",
+   "height_px": 129,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "valid_IMG_0052_2_p1",
+   "image": "thermal/images/valid_IMG_0052_2.jpg",
+   "box": [
+    246,
+    121,
+    279,
+    164
+   ],
+   "split": "test",
+   "height_px": 44,
+   "size": "small",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "valid_IMG_0111_p1",
+   "image": "thermal/images/valid_IMG_0111.jpg",
+   "box": [
+    237,
+    248,
+    270,
+    287
+   ],
+   "split": "test",
+   "height_px": 40,
+   "size": "small",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "valid_IMG_0015_2_p1",
+   "image": "thermal/images/valid_IMG_0015_2.jpg",
+   "box": [
+    284,
+    127,
+    320,
+    237
+   ],
+   "split": "test",
+   "height_px": 111,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "valid_IMG_0015_2_p2",
+   "image": "thermal/images/valid_IMG_0015_2.jpg",
+   "box": [
+    246,
+    130,
+    284,
+    236
+   ],
+   "split": "test",
+   "height_px": 107,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "valid_IMG_0013_3_p1",
+   "image": "thermal/images/valid_IMG_0013_3.jpg",
+   "box": [
+    248,
+    15,
+    415,
+    414
+   ],
+   "split": "test",
+   "height_px": 400,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "valid_IMG_0022_2_p1",
+   "image": "thermal/images/valid_IMG_0022_2.jpg",
+   "box": [
+    335,
+    92,
+    361,
+    181
+   ],
+   "split": "test",
+   "height_px": 90,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "valid_IMG_0022_2_p2",
+   "image": "thermal/images/valid_IMG_0022_2.jpg",
+   "box": [
+    306,
+    94,
+    334,
+    183
+   ],
+   "split": "test",
+   "height_px": 90,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "valid_IMG_0001_3_p1",
+   "image": "thermal/images/valid_IMG_0001_3.jpg",
+   "box": [
+    322,
+    126,
+    378,
+    258
+   ],
+   "split": "test",
+   "height_px": 133,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "valid_IMG_0100_p1",
+   "image": "thermal/images/valid_IMG_0100.jpg",
+   "box": [
+    77,
+    67,
+    171,
+    290
+   ],
+   "split": "test",
+   "height_px": 224,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "test_IMG_0043_2_p1",
+   "image": "thermal/images/test_IMG_0043_2.jpg",
+   "box": [
+    289,
+    115,
+    339,
+    237
+   ],
+   "split": "test",
+   "height_px": 123,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "test_IMG_0043_2_p2",
+   "image": "thermal/images/test_IMG_0043_2.jpg",
+   "box": [
+    232,
+    118,
+    288,
+    242
+   ],
+   "split": "test",
+   "height_px": 125,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "test_IMG_0043_2_p3",
+   "image": "thermal/images/test_IMG_0043_2.jpg",
+   "box": [
+    166,
+    110,
+    245,
+    240
+   ],
+   "split": "test",
+   "height_px": 131,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "test_IMG_0033_2_p1",
+   "image": "thermal/images/test_IMG_0033_2.jpg",
+   "box": [
+    304,
+    192,
+    324,
+    260
+   ],
+   "split": "test",
+   "height_px": 69,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "test_IMG_0031_2_p1",
+   "image": "thermal/images/test_IMG_0031_2.jpg",
+   "box": [
+    344,
+    262,
+    372,
+    348
+   ],
+   "split": "test",
+   "height_px": 87,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "test_IMG_0024_2_p1",
+   "image": "thermal/images/test_IMG_0024_2.jpg",
+   "box": [
+    258,
+    209,
+    278,
+    246
+   ],
+   "split": "test",
+   "height_px": 38,
+   "size": "small",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "test_IMG_0024_2_p2",
+   "image": "thermal/images/test_IMG_0024_2.jpg",
+   "box": [
+    237,
+    212,
+    260,
+    250
+   ],
+   "split": "test",
+   "height_px": 39,
+   "size": "small",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "test_IMG_0106_p1",
+   "image": "thermal/images/test_IMG_0106.jpg",
+   "box": [
+    167,
+    18,
+    233,
+    316
+   ],
+   "split": "test",
+   "height_px": 299,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "test_IMG_0059_p1",
+   "image": "thermal/images/test_IMG_0059.jpg",
+   "box": [
+    46,
+    14,
+    264,
+    415
+   ],
+   "split": "test",
+   "height_px": 402,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "test_IMG_0037_2_p1",
+   "image": "thermal/images/test_IMG_0037_2.jpg",
+   "box": [
+    341,
+    124,
+    358,
+    182
+   ],
+   "split": "test",
+   "height_px": 59,
+   "size": "small",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "test_IMG_0060_p1",
+   "image": "thermal/images/test_IMG_0060.jpg",
+   "box": [
+    39,
+    12,
+    261,
+    414
+   ],
+   "split": "test",
+   "height_px": 403,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "test_IMG_0012_2_p1",
+   "image": "thermal/images/test_IMG_0012_2.jpg",
+   "box": [
+    206,
+    147,
+    246,
+    281
+   ],
+   "split": "test",
+   "height_px": 135,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "test_IMG_0012_2_p2",
+   "image": "thermal/images/test_IMG_0012_2.jpg",
+   "box": [
+    158,
+    156,
+    204,
+    292
+   ],
+   "split": "test",
+   "height_px": 137,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "test_IMG_0002_4_p1",
+   "image": "thermal/images/test_IMG_0002_4.jpg",
+   "box": [
+    276,
+    184,
+    310,
+    248
+   ],
+   "split": "test",
+   "height_px": 65,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "test_IMG_0002_4_p2",
+   "image": "thermal/images/test_IMG_0002_4.jpg",
+   "box": [
+    221,
+    176,
+    272,
+    252
+   ],
+   "split": "test",
+   "height_px": 77,
+   "size": "medium",
+   "source": "Thermal Dogs and People"
+  },
+  {
+   "id": "test_IMG_0006_5_p1",
+   "image": "thermal/images/test_IMG_0006_5.jpg",
+   "box": [
+    87,
+    1,
+    198,
+    389
+   ],
+   "split": "test",
+   "height_px": 389,
+   "size": "large",
+   "source": "Thermal Dogs and People"
+  }
+ ]
+}

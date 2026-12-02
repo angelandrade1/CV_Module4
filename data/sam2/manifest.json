@@ -1,0 +1,1102 @@
+{
+ "images": {
+  "thermal/images/test_IMG_0002_4.jpg": {
+   "people": 2,
+   "seconds": 19.617
+  },
+  "thermal/images/test_IMG_0006_5.jpg": {
+   "people": 1,
+   "seconds": 17.499
+  },
+  "thermal/images/test_IMG_0012_2.jpg": {
+   "people": 2,
+   "seconds": 17.961
+  },
+  "thermal/images/test_IMG_0024_2.jpg": {
+   "people": 2,
+   "seconds": 18.724
+  },
+  "thermal/images/test_IMG_0031_2.jpg": {
+   "people": 1,
+   "seconds": 18.88
+  },
+  "thermal/images/test_IMG_0033_2.jpg": {
+   "people": 1,
+   "seconds": 17.99
+  },
+  "thermal/images/test_IMG_0037_2.jpg": {
+   "people": 1,
+   "seconds": 18.704
+  },
+  "thermal/images/test_IMG_0043_2.jpg": {
+   "people": 3,
+   "seconds": 18.052
+  },
+  "thermal/images/test_IMG_0059.jpg": {
+   "people": 1,
+   "seconds": 17.791
+  },
+  "thermal/images/test_IMG_0060.jpg": {
+   "people": 1,
+   "seconds": 18.853
+  },
+  "thermal/images/test_IMG_0106.jpg": {
+   "people": 1,
+   "seconds": 19.071
+  },
+  "thermal/images/train_IMG_0001_2.jpg": {
+   "people": 3,
+   "seconds": 19.057
+  },
+  "thermal/images/train_IMG_0002_3.jpg": {
+   "people": 1,
+   "seconds": 18.066
+  },
+  "thermal/images/train_IMG_0003_4.jpg": {
+   "people": 2,
+   "seconds": 17.577
+  },
+  "thermal/images/train_IMG_0003_5.jpg": {
+   "people": 1,
+   "seconds": 18.46
+  },
+  "thermal/images/train_IMG_0004_4.jpg": {
+   "people": 2,
+   "seconds": 18.326
+  },
+  "thermal/images/train_IMG_0004_5.jpg": {
+   "people": 1,
+   "seconds": 18.147
+  },
+  "thermal/images/train_IMG_0005_3.jpg": {
+   "people": 2,
+   "seconds": 17.932
+  },
+  "thermal/images/train_IMG_0006_4.jpg": {
+   "people": 2,
+   "seconds": 17.543
+  },
+  "thermal/images/train_IMG_0007_3.jpg": {
+   "people": 1,
+   "seconds": 18.481
+  },
+  "thermal/images/train_IMG_0007_5.jpg": {
+   "people": 1,
+   "seconds": 18.94
+  },
+  "thermal/images/train_IMG_0008_4.jpg": {
+   "people": 1,
+   "seconds": 18.618
+  },
+  "thermal/images/train_IMG_0009_2.jpg": {
+   "people": 1,
+   "seconds": 18.482
+  },
+  "thermal/images/train_IMG_0009_3.jpg": {
+   "people": 1,
+   "seconds": 18.81
+  },
+  "thermal/images/train_IMG_0010_2.jpg": {
+   "people": 1,
+   "seconds": 18.252
+  },
+  "thermal/images/train_IMG_0010_3.jpg": {
+   "people": 1,
+   "seconds": 18.201
+  },
+  "thermal/images/train_IMG_0011_2.jpg": {
+   "people": 2,
+   "seconds": 18.23
+  },
+  "thermal/images/train_IMG_0011_3.jpg": {
+   "people": 1,
+   "seconds": 18.195
+  },
+  "thermal/images/train_IMG_0012_3.jpg": {
+   "people": 1,
+   "seconds": 18.14
+  },
+  "thermal/images/train_IMG_0013_2.jpg": {
+   "people": 2,
+   "seconds": 18.301
+  },
+  "thermal/images/train_IMG_0014_2.jpg": {
+   "people": 2,
+   "seconds": 18.469
+  },
+  "thermal/images/train_IMG_0015_3.jpg": {
+   "people": 1,
+   "seconds": 18.285
+  },
+  "thermal/images/train_IMG_0016_3.jpg": {
+   "people": 1,
+   "seconds": 17.999
+  },
+  "thermal/images/train_IMG_0017_2.jpg": {
+   "people": 2,
+   "seconds": 18.126
+  },
+  "thermal/images/train_IMG_0017_3.jpg": {
+   "people": 1,
+   "seconds": 17.434
+  },
+  "thermal/images/train_IMG_0018_2.jpg": {
+   "people": 2,
+   "seconds": 17.338
+  },
+  "thermal/images/train_IMG_0018_3.jpg": {
+   "people": 1,
+   "seconds": 17.734
+  },
+  "thermal/images/train_IMG_0019_2.jpg": {
+   "people": 2,
+   "seconds": 18.768
+  },
+  "thermal/images/train_IMG_0020_2.jpg": {
+   "people": 2,
+   "seconds": 18.226
+  },
+  "thermal/images/train_IMG_0021_2.jpg": {
+   "people": 2,
+   "seconds": 18.18
+  },
+  "thermal/images/train_IMG_0023_2.jpg": {
+   "people": 2,
+   "seconds": 18.032
+  },
+  "thermal/images/train_IMG_0024_3.jpg": {
+   "people": 1,
+   "seconds": 17.809
+  },
+  "thermal/images/train_IMG_0025_2.jpg": {
+   "people": 2,
+   "seconds": 18.212
+  },
+  "thermal/images/train_IMG_0027_2.jpg": {
+   "people": 1,
+   "seconds": 18.629
+  },
+  "thermal/images/train_IMG_0028_2.jpg": {
+   "people": 1,
+   "seconds": 17.967
+  },
+  "thermal/images/train_IMG_0029_2.jpg": {
+   "people": 1,
+   "seconds": 18.589
+  },
+  "thermal/images/train_IMG_0032_2.jpg": {
+   "people": 1,
+   "seconds": 18.155
+  },
+  "thermal/images/train_IMG_0034_2.jpg": {
+   "people": 1,
+   "seconds": 17.721
+  },
+  "thermal/images/train_IMG_0035_2.jpg": {
+   "people": 1,
+   "seconds": 18.316
+  },
+  "thermal/images/train_IMG_0038.jpg": {
+   "people": 1,
+   "seconds": 18.494
+  },
+  "thermal/images/train_IMG_0045_2.jpg": {
+   "people": 3,
+   "seconds": 18.827
+  },
+  "thermal/images/train_IMG_0046_2.jpg": {
+   "people": 3,
+   "seconds": 18.038
+  },
+  "thermal/images/train_IMG_0049_2.jpg": {
+   "people": 1,
+   "seconds": 19.666
+  },
+  "thermal/images/train_IMG_0051_2.jpg": {
+   "people": 1,
+   "seconds": 18.438
+  },
+  "thermal/images/train_IMG_0053_2.jpg": {
+   "people": 1,
+   "seconds": 19.041
+  },
+  "thermal/images/train_IMG_0057.jpg": {
+   "people": 1,
+   "seconds": 17.977
+  },
+  "thermal/images/train_IMG_0058.jpg": {
+   "people": 1,
+   "seconds": 18.111
+  },
+  "thermal/images/train_IMG_0061.jpg": {
+   "people": 1,
+   "seconds": 17.151
+  },
+  "thermal/images/train_IMG_0062.jpg": {
+   "people": 1,
+   "seconds": 19.161
+  },
+  "thermal/images/train_IMG_0063.jpg": {
+   "people": 1,
+   "seconds": 17.529
+  },
+  "thermal/images/train_IMG_0064.jpg": {
+   "people": 1,
+   "seconds": 17.266
+  },
+  "thermal/images/train_IMG_0065.jpg": {
+   "people": 1,
+   "seconds": 17.768
+  },
+  "thermal/images/train_IMG_0067.jpg": {
+   "people": 1,
+   "seconds": 17.664
+  },
+  "thermal/images/train_IMG_0068.jpg": {
+   "people": 1,
+   "seconds": 18.434
+  },
+  "thermal/images/train_IMG_0069.jpg": {
+   "people": 1,
+   "seconds": 18.353
+  },
+  "thermal/images/train_IMG_0070.jpg": {
+   "people": 1,
+   "seconds": 17.228
+  },
+  "thermal/images/train_IMG_0071.jpg": {
+   "people": 1,
+   "seconds": 18.432
+  },
+  "thermal/images/train_IMG_0072.jpg": {
+   "people": 1,
+   "seconds": 18.119
+  },
+  "thermal/images/train_IMG_0073.jpg": {
+   "people": 1,
+   "seconds": 18.122
+  },
+  "thermal/images/train_IMG_0074.jpg": {
+   "people": 1,
+   "seconds": 17.661
+  },
+  "thermal/images/train_IMG_0077.jpg": {
+   "people": 1,
+   "seconds": 17.471
+  },
+  "thermal/images/train_IMG_0094.jpg": {
+   "people": 2,
+   "seconds": 18.122
+  },
+  "thermal/images/train_IMG_0095.jpg": {
+   "people": 2,
+   "seconds": 18.07
+  },
+  "thermal/images/train_IMG_0096.jpg": {
+   "people": 2,
+   "seconds": 17.599
+  },
+  "thermal/images/train_IMG_0101.jpg": {
+   "people": 1,
+   "seconds": 17.177
+  },
+  "thermal/images/train_IMG_0102.jpg": {
+   "people": 1,
+   "seconds": 18.605
+  },
+  "thermal/images/train_IMG_0103.jpg": {
+   "people": 1,
+   "seconds": 17.468
+  },
+  "thermal/images/train_IMG_0104.jpg": {
+   "people": 1,
+   "seconds": 18.374
+  },
+  "thermal/images/train_IMG_0105.jpg": {
+   "people": 1,
+   "seconds": 18.036
+  },
+  "thermal/images/train_IMG_0107.jpg": {
+   "people": 1,
+   "seconds": 16.66
+  },
+  "thermal/images/train_IMG_0108.jpg": {
+   "people": 1,
+   "seconds": 17.952
+  },
+  "thermal/images/train_IMG_0109.jpg": {
+   "people": 1,
+   "seconds": 17.394
+  },
+  "thermal/images/train_IMG_0110.jpg": {
+   "people": 2,
+   "seconds": 18.657
+  },
+  "thermal/images/train_IMG_0112.jpg": {
+   "people": 1,
+   "seconds": 17.087
+  },
+  "thermal/images/valid_IMG_0001_3.jpg": {
+   "people": 1,
+   "seconds": 17.127
+  },
+  "thermal/images/valid_IMG_0008_2.jpg": {
+   "people": 1,
+   "seconds": 17.252
+  },
+  "thermal/images/valid_IMG_0013_3.jpg": {
+   "people": 1,
+   "seconds": 17.416
+  },
+  "thermal/images/valid_IMG_0014_3.jpg": {
+   "people": 1,
+   "seconds": 18.052
+  },
+  "thermal/images/valid_IMG_0015_2.jpg": {
+   "people": 2,
+   "seconds": 18.291
+  },
+  "thermal/images/valid_IMG_0016_2.jpg": {
+   "people": 2,
+   "seconds": 18.132
+  },
+  "thermal/images/valid_IMG_0022_2.jpg": {
+   "people": 2,
+   "seconds": 17.856
+  },
+  "thermal/images/valid_IMG_0026_2.jpg": {
+   "people": 1,
+   "seconds": 17.84
+  },
+  "thermal/images/valid_IMG_0036_2.jpg": {
+   "people": 1,
+   "seconds": 17.129
+  },
+  "thermal/images/valid_IMG_0044_2.jpg": {
+   "people": 3,
+   "seconds": 17.91
+  },
+  "thermal/images/valid_IMG_0047_2.jpg": {
+   "people": 3,
+   "seconds": 17.74
+  },
+  "thermal/images/valid_IMG_0050.jpg": {
+   "people": 1,
+   "seconds": 17.507
+  },
+  "thermal/images/valid_IMG_0052_2.jpg": {
+   "people": 1,
+   "seconds": 16.833
+  },
+  "thermal/images/valid_IMG_0066.jpg": {
+   "people": 1,
+   "seconds": 17.047
+  },
+  "thermal/images/valid_IMG_0075.jpg": {
+   "people": 1,
+   "seconds": 16.67
+  },
+  "thermal/images/valid_IMG_0092.jpg": {
+   "people": 2,
+   "seconds": 17.571
+  },
+  "thermal/images/valid_IMG_0099.jpg": {
+   "people": 1,
+   "seconds": 17.149
+  },
+  "thermal/images/valid_IMG_0100.jpg": {
+   "people": 1,
+   "seconds": 17.195
+  },
+  "thermal/images/valid_IMG_0111.jpg": {
+   "people": 1,
+   "seconds": 16.855
+  },
+  "rgb/images/FudanPed00001.png": {
+   "people": 2,
+   "seconds": 17.755
+  },
+  "rgb/images/FudanPed00002.png": {
+   "people": 1,
+   "seconds": 17.291
+  },
+  "rgb/images/FudanPed00003.png": {
+   "people": 1,
+   "seconds": 16.936
+  },
+  "rgb/images/FudanPed00004.png": {
+   "people": 2,
+   "seconds": 17.058
+  },
+  "rgb/images/FudanPed00005.png": {
+   "people": 2,
+   "seconds": 17.226
+  },
+  "rgb/images/FudanPed00006.png": {
+   "people": 2,
+   "seconds": 16.773
+  },
+  "rgb/images/FudanPed00007.png": {
+   "people": 3,
+   "seconds": 17.531
+  },
+  "rgb/images/FudanPed00008.png": {
+   "people": 2,
+   "seconds": 18.21
+  },
+  "rgb/images/FudanPed00009.png": {
+   "people": 2,
+   "seconds": 17.529
+  },
+  "rgb/images/FudanPed00010.png": {
+   "people": 1,
+   "seconds": 17.152
+  },
+  "rgb/images/FudanPed00011.png": {
+   "people": 1,
+   "seconds": 17.336
+  },
+  "rgb/images/FudanPed00012.png": {
+   "people": 2,
+   "seconds": 16.874
+  },
+  "rgb/images/FudanPed00013.png": {
+   "people": 1,
+   "seconds": 17.199
+  },
+  "rgb/images/FudanPed00014.png": {
+   "people": 1,
+   "seconds": 16.925
+  },
+  "rgb/images/FudanPed00015.png": {
+   "people": 1,
+   "seconds": 17.589
+  },
+  "rgb/images/FudanPed00016.png": {
+   "people": 3,
+   "seconds": 17.394
+  },
+  "rgb/images/FudanPed00017.png": {
+   "people": 1,
+   "seconds": 17.967
+  },
+  "rgb/images/FudanPed00018.png": {
+   "people": 1,
+   "seconds": 18.257
+  },
+  "rgb/images/FudanPed00019.png": {
+   "people": 2,
+   "seconds": 17.707
+  },
+  "rgb/images/FudanPed00020.png": {
+   "people": 1,
+   "seconds": 17.483
+  },
+  "rgb/images/FudanPed00021.png": {
+   "people": 3,
+   "seconds": 19.339
+  },
+  "rgb/images/FudanPed00022.png": {
+   "people": 2,
+   "seconds": 18.546
+  },
+  "rgb/images/FudanPed00023.png": {
+   "people": 1,
+   "seconds": 18.686
+  },
+  "rgb/images/FudanPed00024.png": {
+   "people": 1,
+   "seconds": 18.336
+  },
+  "rgb/images/FudanPed00025.png": {
+   "people": 6,
+   "seconds": 18.915
+  },
+  "rgb/images/FudanPed00026.png": {
+   "people": 2,
+   "seconds": 18.756
+  },
+  "rgb/images/FudanPed00027.png": {
+   "people": 1,
+   "seconds": 18.5
+  },
+  "rgb/images/FudanPed00028.png": {
+   "people": 2,
+   "seconds": 17.954
+  },
+  "rgb/images/FudanPed00029.png": {
+   "people": 1,
+   "seconds": 17.832
+  },
+  "rgb/images/FudanPed00030.png": {
+   "people": 1,
+   "seconds": 17.848
+  },
+  "rgb/images/FudanPed00031.png": {
+   "people": 1,
+   "seconds": 18.518
+  },
+  "rgb/images/FudanPed00032.png": {
+   "people": 1,
+   "seconds": 18.557
+  },
+  "rgb/images/FudanPed00033.png": {
+   "people": 1,
+   "seconds": 17.751
+  },
+  "rgb/images/FudanPed00034.png": {
+   "people": 1,
+   "seconds": 18.284
+  },
+  "rgb/images/FudanPed00035.png": {
+   "people": 1,
+   "seconds": 18.046
+  },
+  "rgb/images/FudanPed00036.png": {
+   "people": 4,
+   "seconds": 18.777
+  },
+  "rgb/images/FudanPed00037.png": {
+   "people": 2,
+   "seconds": 18.948
+  },
+  "rgb/images/FudanPed00038.png": {
+   "people": 1,
+   "seconds": 17.725
+  },
+  "rgb/images/FudanPed00039.png": {
+   "people": 2,
+   "seconds": 18.385
+  },
+  "rgb/images/FudanPed00040.png": {
+   "people": 2,
+   "seconds": 19.007
+  },
+  "rgb/images/FudanPed00041.png": {
+   "people": 3,
+   "seconds": 19.63
+  },
+  "rgb/images/FudanPed00042.png": {
+   "people": 2,
+   "seconds": 19.437
+  },
+  "rgb/images/FudanPed00043.png": {
+   "people": 3,
+   "seconds": 20.177
+  },
+  "rgb/images/FudanPed00044.png": {
+   "people": 4,
+   "seconds": 19.313
+  },
+  "rgb/images/FudanPed00045.png": {
+   "people": 3,
+   "seconds": 20.575
+  },
+  "rgb/images/FudanPed00046.png": {
+   "people": 4,
+   "seconds": 18.608
+  },
+  "rgb/images/FudanPed00047.png": {
+   "people": 3,
+   "seconds": 18.032
+  },
+  "rgb/images/FudanPed00048.png": {
+   "people": 4,
+   "seconds": 19.008
+  },
+  "rgb/images/FudanPed00049.png": {
+   "people": 3,
+   "seconds": 18.811
+  },
+  "rgb/images/FudanPed00050.png": {
+   "people": 2,
+   "seconds": 19.192
+  },
+  "rgb/images/FudanPed00051.png": {
+   "people": 1,
+   "seconds": 20.12
+  },
+  "rgb/images/FudanPed00052.png": {
+   "people": 1,
+   "seconds": 18.508
+  },
+  "rgb/images/FudanPed00053.png": {
+   "people": 2,
+   "seconds": 20.522
+  },
+  "rgb/images/FudanPed00054.png": {
+   "people": 3,
+   "seconds": 19.831
+  },
+  "rgb/images/FudanPed00055.png": {
+   "people": 1,
+   "seconds": 22.09
+  },
+  "rgb/images/FudanPed00056.png": {
+   "people": 3,
+   "seconds": 20.658
+  },
+  "rgb/images/FudanPed00057.png": {
+   "people": 5,
+   "seconds": 21.378
+  },
+  "rgb/images/FudanPed00058.png": {
+   "people": 8,
+   "seconds": 20.276
+  },
+  "rgb/images/FudanPed00059.png": {
+   "people": 3,
+   "seconds": 20.998
+  },
+  "rgb/images/FudanPed00060.png": {
+   "people": 3,
+   "seconds": 19.413
+  },
+  "rgb/images/FudanPed00061.png": {
+   "people": 3,
+   "seconds": 17.654
+  },
+  "rgb/images/FudanPed00062.png": {
+   "people": 2,
+   "seconds": 18.995
+  },
+  "rgb/images/FudanPed00063.png": {
+   "people": 5,
+   "seconds": 18.883
+  },
+  "rgb/images/FudanPed00064.png": {
+   "people": 3,
+   "seconds": 18.49
+  },
+  "rgb/images/FudanPed00065.png": {
+   "people": 5,
+   "seconds": 19.585
+  },
+  "rgb/images/FudanPed00066.png": {
+   "people": 1,
+   "seconds": 18.408
+  },
+  "rgb/images/FudanPed00067.png": {
+   "people": 1,
+   "seconds": 19.075
+  },
+  "rgb/images/FudanPed00068.png": {
+   "people": 1,
+   "seconds": 20.074
+  },
+  "rgb/images/FudanPed00069.png": {
+   "people": 1,
+   "seconds": 19.2
+  },
+  "rgb/images/FudanPed00070.png": {
+   "people": 1,
+   "seconds": 19.004
+  },
+  "rgb/images/FudanPed00071.png": {
+   "people": 3,
+   "seconds": 18.424
+  },
+  "rgb/images/FudanPed00072.png": {
+   "people": 1,
+   "seconds": 17.401
+  },
+  "rgb/images/FudanPed00073.png": {
+   "people": 2,
+   "seconds": 18.687
+  },
+  "rgb/images/FudanPed00074.png": {
+   "people": 2,
+   "seconds": 18.093
+  },
+  "rgb/images/PennPed00001.png": {
+   "people": 5,
+   "seconds": 18.623
+  },
+  "rgb/images/PennPed00002.png": {
+   "people": 6,
+   "seconds": 20.934
+  },
+  "rgb/images/PennPed00003.png": {
+   "people": 3,
+   "seconds": 19.247
+  },
+  "rgb/images/PennPed00004.png": {
+   "people": 5,
+   "seconds": 19.648
+  },
+  "rgb/images/PennPed00005.png": {
+   "people": 5,
+   "seconds": 18.805
+  },
+  "rgb/images/PennPed00006.png": {
+   "people": 4,
+   "seconds": 19.105
+  },
+  "rgb/images/PennPed00007.png": {
+   "people": 5,
+   "seconds": 18.386
+  },
+  "rgb/images/PennPed00008.png": {
+   "people": 4,
+   "seconds": 19.631
+  },
+  "rgb/images/PennPed00009.png": {
+   "people": 7,
+   "seconds": 17.864
+  },
+  "rgb/images/PennPed00010.png": {
+   "people": 6,
+   "seconds": 19.812
+  },
+  "rgb/images/PennPed00011.png": {
+   "people": 2,
+   "seconds": 18.829
+  },
+  "rgb/images/PennPed00012.png": {
+   "people": 1,
+   "seconds": 17.647
+  },
+  "rgb/images/PennPed00013.png": {
+   "people": 4,
+   "seconds": 18.593
+  },
+  "rgb/images/PennPed00014.png": {
+   "people": 4,
+   "seconds": 18.555
+  },
+  "rgb/images/PennPed00015.png": {
+   "people": 3,
+   "seconds": 19.215
+  },
+  "rgb/images/PennPed00016.png": {
+   "people": 3,
+   "seconds": 18.578
+  },
+  "rgb/images/PennPed00017.png": {
+   "people": 2,
+   "seconds": 17.294
+  },
+  "rgb/images/PennPed00018.png": {
+   "people": 2,
+   "seconds": 18.551
+  },
+  "rgb/images/PennPed00019.png": {
+   "people": 7,
+   "seconds": 18.586
+  },
+  "rgb/images/PennPed00020.png": {
+   "people": 3,
+   "seconds": 17.977
+  },
+  "rgb/images/PennPed00021.png": {
+   "people": 3,
+   "seconds": 18.606
+  },
+  "rgb/images/PennPed00022.png": {
+   "people": 5,
+   "seconds": 17.539
+  },
+  "rgb/images/PennPed00023.png": {
+   "people": 1,
+   "seconds": 18.163
+  },
+  "rgb/images/PennPed00024.png": {
+   "people": 1,
+   "seconds": 17.177
+  },
+  "rgb/images/PennPed00025.png": {
+   "people": 3,
+   "seconds": 18.317
+  },
+  "rgb/images/PennPed00026.png": {
+   "people": 2,
+   "seconds": 18.014
+  },
+  "rgb/images/PennPed00027.png": {
+   "people": 3,
+   "seconds": 17.875
+  },
+  "rgb/images/PennPed00028.png": {
+   "people": 1,
+   "seconds": 18.294
+  },
+  "rgb/images/PennPed00029.png": {
+   "people": 4,
+   "seconds": 17.92
+  },
+  "rgb/images/PennPed00030.png": {
+   "people": 3,
+   "seconds": 18.343
+  },
+  "rgb/images/PennPed00031.png": {
+   "people": 1,
+   "seconds": 18.227
+  },
+  "rgb/images/PennPed00032.png": {
+   "people": 1,
+   "seconds": 17.745
+  },
+  "rgb/images/PennPed00033.png": {
+   "people": 4,
+   "seconds": 17.565
+  },
+  "rgb/images/PennPed00034.png": {
+   "people": 4,
+   "seconds": 18.357
+  },
+  "rgb/images/PennPed00035.png": {
+   "people": 3,
+   "seconds": 17.664
+  },
+  "rgb/images/PennPed00036.png": {
+   "people": 2,
+   "seconds": 17.279
+  },
+  "rgb/images/PennPed00037.png": {
+   "people": 1,
+   "seconds": 16.022
+  },
+  "rgb/images/PennPed00038.png": {
+   "people": 1,
+   "seconds": 18.046
+  },
+  "rgb/images/PennPed00039.png": {
+   "people": 1,
+   "seconds": 17.194
+  },
+  "rgb/images/PennPed00040.png": {
+   "people": 1,
+   "seconds": 17.258
+  },
+  "rgb/images/PennPed00041.png": {
+   "people": 1,
+   "seconds": 18.521
+  },
+  "rgb/images/PennPed00042.png": {
+   "people": 2,
+   "seconds": 17.889
+  },
+  "rgb/images/PennPed00043.png": {
+   "people": 5,
+   "seconds": 18.788
+  },
+  "rgb/images/PennPed00044.png": {
+   "people": 4,
+   "seconds": 18.38
+  },
+  "rgb/images/PennPed00045.png": {
+   "people": 6,
+   "seconds": 18.29
+  },
+  "rgb/images/PennPed00046.png": {
+   "people": 3,
+   "seconds": 18.345
+  },
+  "rgb/images/PennPed00047.png": {
+   "people": 3,
+   "seconds": 18.385
+  },
+  "rgb/images/PennPed00048.png": {
+   "people": 3,
+   "seconds": 18.005
+  },
+  "rgb/images/PennPed00049.png": {
+   "people": 4,
+   "seconds": 17.059
+  },
+  "rgb/images/PennPed00050.png": {
+   "people": 1,
+   "seconds": 17.615
+  },
+  "rgb/images/PennPed00051.png": {
+   "people": 4,
+   "seconds": 19.559
+  },
+  "rgb/images/PennPed00052.png": {
+   "people": 5,
+   "seconds": 18.122
+  },
+  "rgb/images/PennPed00053.png": {
+   "people": 2,
+   "seconds": 18.245
+  },
+  "rgb/images/PennPed00054.png": {
+   "people": 1,
+   "seconds": 17.112
+  },
+  "rgb/images/PennPed00055.png": {
+   "people": 2,
+   "seconds": 17.992
+  },
+  "rgb/images/PennPed00056.png": {
+   "people": 3,
+   "seconds": 18.547
+  },
+  "rgb/images/PennPed00057.png": {
+   "people": 2,
+   "seconds": 18.358
+  },
+  "rgb/images/PennPed00058.png": {
+   "people": 4,
+   "seconds": 18.273
+  },
+  "rgb/images/PennPed00059.png": {
+   "people": 2,
+   "seconds": 18.161
+  },
+  "rgb/images/PennPed00060.png": {
+   "people": 5,
+   "seconds": 19.118
+  },
+  "rgb/images/PennPed00061.png": {
+   "people": 2,
+   "seconds": 18.566
+  },
+  "rgb/images/PennPed00062.png": {
+   "people": 4,
+   "seconds": 17.181
+  },
+  "rgb/images/PennPed00063.png": {
+   "people": 1,
+   "seconds": 18.537
+  },
+  "rgb/images/PennPed00064.png": {
+   "people": 1,
+   "seconds": 17.604
+  },
+  "rgb/images/PennPed00065.png": {
+   "people": 1,
+   "seconds": 17.731
+  },
+  "rgb/images/PennPed00066.png": {
+   "people": 3,
+   "seconds": 17.997
+  },
+  "rgb/images/PennPed00067.png": {
+   "people": 1,
+   "seconds": 16.381
+  },
+  "rgb/images/PennPed00068.png": {
+   "people": 4,
+   "seconds": 18.281
+  },
+  "rgb/images/PennPed00069.png": {
+   "people": 2,
+   "seconds": 17.783
+  },
+  "rgb/images/PennPed00070.png": {
+   "people": 2,
+   "seconds": 18.467
+  },
+  "rgb/images/PennPed00071.png": {
+   "people": 6,
+   "seconds": 19.368
+  },
+  "rgb/images/PennPed00072.png": {
+   "people": 2,
+   "seconds": 17.498
+  },
+  "rgb/images/PennPed00073.png": {
+   "people": 3,
+   "seconds": 17.807
+  },
+  "rgb/images/PennPed00074.png": {
+   "people": 3,
+   "seconds": 17.397
+  },
+  "rgb/images/PennPed00075.png": {
+   "people": 1,
+   "seconds": 17.856
+  },
+  "rgb/images/PennPed00076.png": {
+   "people": 1,
+   "seconds": 17.393
+  },
+  "rgb/images/PennPed00077.png": {
+   "people": 1,
+   "seconds": 17.54
+  },
+  "rgb/images/PennPed00078.png": {
+   "people": 1,
+   "seconds": 17.478
+  },
+  "rgb/images/PennPed00079.png": {
+   "people": 1,
+   "seconds": 17.082
+  },
+  "rgb/images/PennPed00080.png": {
+   "people": 3,
+   "seconds": 18.165
+  },
+  "rgb/images/PennPed00081.png": {
+   "people": 3,
+   "seconds": 19.352
+  },
+  "rgb/images/PennPed00082.png": {
+   "people": 1,
+   "seconds": 18.006
+  },
+  "rgb/images/PennPed00083.png": {
+   "people": 2,
+   "seconds": 17.65
+  },
+  "rgb/images/PennPed00084.png": {
+   "people": 3,
+   "seconds": 16.558
+  },
+  "rgb/images/PennPed00085.png": {
+   "people": 2,
+   "seconds": 17.705
+  },
+  "rgb/images/PennPed00086.png": {
+   "people": 5,
+   "seconds": 17.976
+  },
+  "rgb/images/PennPed00087.png": {
+   "people": 1,
+   "seconds": 17.819
+  },
+  "rgb/images/PennPed00088.png": {
+   "people": 1,
+   "seconds": 18.108
+  },
+  "rgb/images/PennPed00089.png": {
+   "people": 2,
+   "seconds": 18.477
+  },
+  "rgb/images/PennPed00090.png": {
+   "people": 3,
+   "seconds": 17.663
+  },
+  "rgb/images/PennPed00091.png": {
+   "people": 1,
+   "seconds": 17.381
+  },
+  "rgb/images/PennPed00092.png": {
+   "people": 2,
+   "seconds": 16.76
+  },
+  "rgb/images/PennPed00093.png": {
+   "people": 1,
+   "seconds": 16.911
+  },
+  "rgb/images/PennPed00094.png": {
+   "people": 1,
+   "seconds": 17.411
+  },
+  "rgb/images/PennPed00095.png": {
+   "people": 2,
+   "seconds": 17.45
+  },
+  "rgb/images/PennPed00096.png": {
+   "people": 2,
+   "seconds": 17.237
+  }
+ },
+ "model": "sam2.1_l",
+ "implementation": "ultralytics 8.4.216",
+ "torch": "2.15.0+cu132",
+ "device": "cpu",
+ "cpu": "x86_64",
+ "prompt": "one bounding box per person"
+}
